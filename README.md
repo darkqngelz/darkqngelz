@@ -28,7 +28,7 @@ Please always interact with caution, i block freely.
 
 </td>
 <td valign="middle" width="230">
-<img src="1.gifL" width="220">
+<img src="1.gif" width="220">
 </td>
 </tr>
 </table>
