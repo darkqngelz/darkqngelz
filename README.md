@@ -13,7 +13,7 @@
 **𝓠ngel or Angel**  
 𝓗e / 𝓗im  .  
 . Semi afk 
-[Deco my tree ]([https://decomytree.net/t/gnqddzjs)) 🕸️ [Strawpage](https://zanys-info.straw.page/)  
+[Deco my tree ]([https://decomytree.net/t/gnqddzjs) 🕸️ [Strawpage](https://zanys-info.straw.page/)  
 
 <br clear="left">
 
