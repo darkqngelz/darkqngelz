@@ -11,7 +11,7 @@
 <img src="teto2.png" width="200" align="left">
 
 **𝓠ngel or Angel**  
-𝓗e / Him  .  
+𝓗e / 𝓗im  .  
 . Semi afk 
 [WIP](YOUR_LINK) 🕸️ [WIP](YOUR_LINK)  
 
