@@ -33,7 +33,7 @@ W2I cs im offtab alot
 </tr>
 </table>
 
-<a href="YOUR_MAIN_LINK"><kbd>&nbsp;&nbsp; <b>G O &nbsp; T O &nbsp; T  R E E</b> &nbsp;&nbsp;</kbd></a>
+<a href="(https://decomytree.net/t/gnqddzjs)"><kbd>&nbsp;&nbsp; <b>G O &nbsp; T O &nbsp; T  R E E</b> &nbsp;&nbsp;</kbd></a>
 
 </div>
 
