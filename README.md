@@ -8,7 +8,7 @@
 
 ---
 
-<img src="YOUR_SMALL_ICON_URL" width="90" align="left">
+<img src="teto 2.png" width="90" align="left">
 
 **𝓠ngel or Angel**  
 𝓗e / Him  .  
@@ -27,7 +27,7 @@
 
 </td>
 <td valign="middle" width="230">
-<img src="1.gif" width="400">
+<img src="teto.png" width="400">
 </td>
 </tr>
 </table>
