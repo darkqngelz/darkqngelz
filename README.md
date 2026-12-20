@@ -29,7 +29,7 @@
 <br>
 
 <!-- BOTTOM ROW: Social links and final decorations -->
-( ͡ . . ͡ ) &nbsp; • &nbsp;  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  [I'll see you](wipwip) &nbsp;&nbsp; • &nbsp;&nbsp;  [soon!](wipwip) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  ⊹
+( ͡ . . ͡ ) &nbsp; • &nbsp;  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  [WIP](wipwip) &nbsp;&nbsp; • &nbsp;&nbsp;  [WIP](wipwip) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  ⊹
 <br>
  . ─── ── ─
 10/31/2026
@@ -46,3 +46,6 @@ TW: I have fawning (trauma) .  I HATE to argue with anyone because it gives me e
 
 
 [𝓥AMPIRESPAWN](https://github.com/VAMPIRE-SPAWN) , thank you for ur kind gimmick in my strawpage , I appreciate it. !!  ♡ <3
+
+
+Probably will make a new read.me n stuff
