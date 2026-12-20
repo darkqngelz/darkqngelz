@@ -1,40 +1,67 @@
 <div align="center">
 
-<!-- TOP ROW: Scattered header details -->
-<code>. 𝓾ser</code> &nbsp; / &nbsp; <code>𝓆ngel . 𝓐ngel </code> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ✵ <i> 𝓱e / 𝓱im /  . </i> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  ᴘᴀʀᴀɴᴏɪᴅ / sʜʏ / 𝓼ensitive .
+<!-- OUTER WINDOW CONTAINER -->
+<table>
+  <tr>
+    <!-- LEFT SIDE: HEADER, INFO, AND DNI -->
+    <td valign="top" width="360">
+    
+      <!-- Top Window Title -->
+      <code>. co / obliteration</code>
+      <hr>
 
-<br><br>
+      <!-- Nested Table for Small Icon + Bio Text -->
+      <table>
+        <tr>
+          <td valign="top">
+            <kbd><img src="YOUR_SMALL_SQUARE_ICON_URL" width="95"></kbd>
+          </td>
+          <td valign="top">
+            <b>Felico or Raithe</b><br>
+            he/him achillean 🛡️<br>
+            ➖ cNPD + pmdd<br>
+            <a href="YOUR_DIRECTORY_LINK">Directory</a> 🕸️ <a href="YOUR_EXT_LINK">Ext.</a>
+          </td>
+        </tr>
+      </table>
 
-<!-- LEFT SIDE FLOATING TEXT & SYMBOLS -->
-<p align="left">
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  𝓱opes and 𝓭reams . 4:39 𝓅𝓂 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <i>// 𝒹ay𝒹reamer</i> <br>
-&nbsp;&nbsp;&nbsp;&nbsp;  <b>𝓲nt / 𝙗mf . </b> .  <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <i>𝖎𝖓𝖙𝖗𝖔vert</i> &nbsp; ✦
-</p>
+      <hr>
 
-<img src="one.png" width="700" align="center" style="margin: 10px;">
-<!-- THE MAIN CENTRAL IMAGE (Floats to allow text wrapping) -->
-<img src="angell.webp" width="600" align="center" style="margin: 10px;">
+      <!-- Middle Warning / AC Section -->
+      ⚫ ⚫ ⚫ <b>AC:</b> liumiao41424 on lofter<br>
+      Please always interact with caution, i block freely. &nbsp; <img src="YOUR_MINI_BANNER_URL" width="85">
 
-<img src="two.png" width="700" align="center" style="margin: 10px;">
+      <br><br>
 
+      <!-- Bottom Quote -->
+      <p align="center"><i>take my whole life too . . .</i></p>
 
-<!-- RIGHT SIDE FLOATING TEXT & SYMBOLS -->
-<p align="right">
-✧ &nbsp; <i>𝓹ony𝓽own account only .</i> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <br>
- <b> not 𝓽aken</b> &nbsp;&nbsp;&nbsp;&nbsp;  <br>
-<i>𝓶usic 𝓵over</i> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp;&nbsp;&nbsp;&nbsp;
-</p>
+    </td>
 
-<br>
+    <!-- RIGHT SIDE: LARGE CHARACTER PORTRAIT -->
+    <td valign="middle" width="240">
+      <img src="YOUR_TALL_CHARACTER_ART_URL" width="230">
+    </td>
+  </tr>
+</table>
 
-<!-- BOTTOM ROW: Social links and final decorations -->
-( ͡ . . ͡ ) &nbsp; • &nbsp;  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  [WIP](wipwip) &nbsp;&nbsp; • &nbsp;&nbsp;  [WIP](wipwip) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  ⊹
-<br>
- . ─── ── ─
-10/31/2026
+<!-- BOTTOM BAR: HANGING CORD & CLICKABLE "GO TO MAIN" BUTTON -->
+<table>
+  <tr>
+    <td width="360" align="left" valign="top">
+      <!-- Hanging phone cord graphic -->
+      <img src="YOUR_HANGING_CORD_URL" width="60">
+    </td>
+    <td width="240" align="right" valign="top">
+      <br>
+      <!-- Clickable Button -->
+      <a href="YOUR_MAIN_PAGE_LINK">
+        <kbd>&nbsp;&nbsp; <b>G O &nbsp; T O &nbsp; M A I N</b> &nbsp;&nbsp;</kbd>
+      </a>
+    </td>
+  </tr>
+</table>
+
 </div>
-<!-- THE MAIN CENTRAL IMAGE (Floats to allow text wrapping) -->
-<img src="yh.webp" width="100" align="center" style="margin: 10px;">
 
 ![၇ৎㅤ˖ㅤ࣪loves](https://komarev.com/ghpvc/?username=darkqngelz)
