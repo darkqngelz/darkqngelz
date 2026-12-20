@@ -10,17 +10,16 @@
 
 <img src="YOUR_SMALL_ICON_URL" width="90" align="left">
 
-**Felico or Raithe**  
-he/him achillean 🛡️  
-➖ cNPD + pmdd  
-[Directory](YOUR_LINK) 🕸️ [Ext.](YOUR_LINK)  
+**𝓠ngel or Angel**  
+𝓗e / Him  .  
+. Semi afk 
+[WIP](YOUR_LINK) 🕸️ [WIP](YOUR_LINK)  
 
 <br clear="left">
 
 ---
 
-⚫ ⚫ ⚫ **AC:** liumiao41424 on lofter  
-Please always interact with caution, i block freely.
+ . 𝓦ith friends . Ponytown account.
 
 <br>
 
