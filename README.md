@@ -27,7 +27,7 @@
 
 </td>
 <td valign="middle" width="230">
-<img src="teto.png" width="400">
+<img src="teto.png" width="700">
 </td>
 </tr>
 </table>
