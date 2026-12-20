@@ -13,7 +13,7 @@
 </p>
 
 <!-- THE MAIN CENTRAL IMAGE (Floats to allow text wrapping) -->
-<img src="wings.gif" width="600" align="center" style="margin: 10px;">
+<img src="angell.webp" width="600" align="center" style="margin: 10px;">
 
 
 
