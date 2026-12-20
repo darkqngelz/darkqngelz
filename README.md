@@ -25,6 +25,7 @@
 
 *"𝔯𝔢𝔡 𝔟𝔩𝔢𝔢𝔡𝔦𝔫𝔤 𝔥𝔢𝔞𝔯𝔱s." . . .*
 
+𝓐rt by Lux/k4nadei on 𝓟interest.
 </td>
 <td valign="middle" width="500">
 <img src="teto.png" width="500">
