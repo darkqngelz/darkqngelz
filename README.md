@@ -23,7 +23,7 @@
 
 <br>
 
-*take my whole life too . . .*
+*"𝔯𝔢𝔡 𝔟𝔩𝔢𝔢𝔡𝔦𝔫𝔤 𝔥𝔢𝔞𝔯𝔱s." . . .*
 
 </td>
 <td valign="middle" width="500">
