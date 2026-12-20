@@ -8,7 +8,7 @@
 
 ---
 
-<img src="teto2.png" width="90" align="left">
+<img src="teto2.png" width="200" align="left">
 
 **𝓠ngel or Angel**  
 𝓗e / Him  .  
