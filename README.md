@@ -25,6 +25,8 @@ W2I cs im offtab alot
 
 *"𝔯𝔢𝔡 𝔟𝔩𝔢𝔢𝔡𝔦𝔫𝔤 𝔥𝔢𝔞𝔯𝔱s." . . .*
 
+𝓲 appreciate those who don't make me feel alone .  ♡
+
 𝓐rt by Lux/k4nadei on 𝓟interest.
 </td>
 <td valign="middle" width="500">
