@@ -26,8 +26,8 @@
 *take my whole life too . . .*
 
 </td>
-<td valign="middle" width="600">
-<img src="teto.png" width="600">
+<td valign="middle" width="500">
+<img src="teto.png" width="500">
 </td>
 </tr>
 </table>
