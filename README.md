@@ -39,7 +39,6 @@
 
 ![၇ৎㅤ˖ㅤ࣪loves](https://komarev.com/ghpvc/?username=darkqngelz)
 
- ✧ [𝓦umble](https://github.com/tirgery123) ✧ [𝓓eepaffection](https://github.com/deepaffection) ✧ [𝓐NTlHERO](https://github.com/ANTlHERO)  ✧    [𝓡yu](nolink) <3
 
 - - - - - -  -  - -- -- - -- - - -- - - - - -
 TW: I have fawning (trauma) .  I HATE to argue with anyone because it gives me extreme anxiety. please don't say anything rude unless its a joke.
