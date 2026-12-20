@@ -40,11 +40,6 @@
 ![၇ৎㅤ˖ㅤ࣪loves](https://komarev.com/ghpvc/?username=darkqngelz)
 
 
-- - - - - -  -  - -- -- - -- - - -- - - - - -
-TW: I have fawning (trauma) .  I HATE to argue with anyone because it gives me extreme anxiety. please don't say anything rude unless its a joke.
-- -  - -- - - --  - - - - - - - - - - - - - - -
-
-
 [𝓥AMPIRESPAWN](https://github.com/VAMPIRE-SPAWN) , thank you for ur kind gimmick in my strawpage , I appreciate it. !!  ♡ <3
 
 
