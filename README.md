@@ -38,9 +38,3 @@
 <img src="yh.webp" width="100" align="center" style="margin: 10px;">
 
 ![၇ৎㅤ˖ㅤ࣪loves](https://komarev.com/ghpvc/?username=darkqngelz)
-
-
-[𝓥AMPIRESPAWN](https://github.com/VAMPIRE-SPAWN) , thank you for ur kind gimmick in my strawpage , I appreciate it. !!  ♡ <3
-
-
-Probably will make a new read.me n stuff
