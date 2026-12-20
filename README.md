@@ -12,9 +12,11 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <i>𝖎𝖓𝖙𝖗𝖔vert</i> &nbsp; ✦
 </p>
 
+<img src="one.png" width="700" align="center" style="margin: 10px;">
 <!-- THE MAIN CENTRAL IMAGE (Floats to allow text wrapping) -->
 <img src="angell.webp" width="600" align="center" style="margin: 10px;">
 
+<img src="two.png" width="700" align="center" style="margin: 10px;">
 
 
 <!-- RIGHT SIDE FLOATING TEXT & SYMBOLS -->
