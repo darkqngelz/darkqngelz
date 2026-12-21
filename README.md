@@ -40,3 +40,6 @@ W2I cs im offtab alot
 </div>
 
 ![၇ৎㅤ˖ㅤ࣪loves](https://komarev.com/ghpvc/?username=darkqngelz)
+
+
+<img src="drawing.png" width="500">
