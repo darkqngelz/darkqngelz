@@ -10,7 +10,7 @@
 
 <img src="teto2.png" width="200" align="left">
 
-**𝓠ngel or Angel**  <img src="nyan cat.webp" width="300">
+**𝓠ngel or Angel**  <img src="nyan cat.webp" width="50">
 𝓗e / 𝓗im  .  
 [Deco my tree](https://decomytree.net/t/gnqddzjs) 🕸️ [Strawpage](https://zanys-info.straw.page/)  
 
