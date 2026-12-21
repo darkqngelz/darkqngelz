@@ -30,7 +30,7 @@ W2I cs im offtab alot
 𝓐rt by Lux/k4nadei on 𝓟interest.
 </td>
 <td valign="middle" width="500">
-<img src="dazz.png" width="500">
+<img src="dazaiiii.png" width="500">
 </td>
 </tr>
 </table>
