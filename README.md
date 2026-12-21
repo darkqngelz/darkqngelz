@@ -41,6 +41,7 @@ W2I cs im offtab alot
 
 ![၇ৎㅤ˖ㅤ࣪loves](https://komarev.com/ghpvc/?username=darkqngelz)
 
+<img src="joy.webp" width="50">
 
 <img src="drawing.png" width="300">
 
