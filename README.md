@@ -29,8 +29,8 @@ W2I cs im offtab alot
 
 𝓐rt by Lux/k4nadei on 𝓟interest.
 </td>
-<td valign="middle" width="500">
-<img src="1.gif" width="500">
+<td valign="middle" width="400">
+<img src="1.gif" width="400">
 </td>
 </tr>
 </table>
