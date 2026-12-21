@@ -38,11 +38,8 @@ W2I cs im offtab alot
 <a href="(https://decomytree.net/t/gnqddzjs)"><kbd>&nbsp;&nbsp; <b>I N T &nbsp; F R E E L Y &nbsp; S-A F K </b> &nbsp;&nbsp;</kbd></a>
 
 </div>
-
+<img src="joy.webp" width="50">
 ![၇ৎㅤ˖ㅤ࣪loves](https://komarev.com/ghpvc/?username=darkqngelz)
 
-<img src="joy.webp" width="50">
 
-<img src="drawing.png" width="300">
 
-@VAMPIRE-SPAWN , I drew this for you in your strawpage but the whole thing deleted when I was tryna redo something , I'm glad I atleast took a screenshot cough-
