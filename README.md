@@ -8,9 +8,9 @@
 
 ---
 
-<img src="a.png" width="200" align="left">
+<img src="coffin.png" width="200" align="left">
 
-**𝓠ngel or Angel**  <img src="divider colorr.png" width="50">
+**𝓠ngel or Angel**  <img src="gothic dividrr.png" width="50">
 𝓗e / 𝓗im  .  
 [Deco my tree](https://decomytree.net/t/gnqddzjs) 🕸️ [Strawpage](https://zanys-info.straw.page/)  
 
@@ -30,7 +30,7 @@ W2I cs im offtab alot
 𝓐rt by Lux/k4nadei on 𝓟interest.
 </td>
 <td valign="middle" width="500">
-<img src="e.png" width="500">
+<img src="1.gif" width="500">
 </td>
 </tr>
 </table>
