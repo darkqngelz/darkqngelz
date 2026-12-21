@@ -42,8 +42,5 @@ W2I cs im offtab alot
 
 ![၇ৎㅤ˖ㅤ࣪loves](https://komarev.com/ghpvc/?username=darkqngelz)
 
-<video width="600" controls>
-   <source src="clip 4" type="video/mp4">
-   Your browser does not support the video tag
-</video>
+https://github.com/user-attachments/assets/2997dd1a-a03b-4a9d-a812-cf712138fc88
 
