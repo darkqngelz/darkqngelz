@@ -8,9 +8,9 @@
 
 ---
 
-<img src="teto2.png" width="200" align="left">
+<img src="dazai.png" width="200" align="left">
 
-**𝓠ngel or Angel**  <img src="nyan cat.webp" width="50">
+**𝓠ngel or Angel**  <img src="divider colorr.png" width="50">
 𝓗e / 𝓗im  .  
 [Deco my tree](https://decomytree.net/t/gnqddzjs) 🕸️ [Strawpage](https://zanys-info.straw.page/)  
 
@@ -30,7 +30,7 @@ W2I cs im offtab alot
 𝓐rt by Lux/k4nadei on 𝓟interest.
 </td>
 <td valign="middle" width="500">
-<img src="teto.png" width="500">
+<img src="dazz.png" width="500">
 </td>
 </tr>
 </table>
