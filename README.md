@@ -42,5 +42,5 @@ W2I cs im offtab alot
 
 ![၇ৎㅤ˖ㅤ࣪loves](https://komarev.com/ghpvc/?username=darkqngelz)
 
-
+<img src="clip 4.mp4" width="50">
 
