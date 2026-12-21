@@ -42,6 +42,6 @@ W2I cs im offtab alot
 ![၇ৎㅤ˖ㅤ࣪loves](https://komarev.com/ghpvc/?username=darkqngelz)
 
 
-<img src="drawing.png" width="200">
+<img src="drawing.png" width="400">
 
 @VAMPIRE-SPAWN , I drew this for you in your strawpage but the whole thing deleted when I was tryna redo something , I'm glad I atleast took a screenshot cough-
