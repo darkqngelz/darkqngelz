@@ -27,6 +27,8 @@ W2I cs im offtab alot
 
 𝓲 appreciate those who don't make me feel alone .  ♡
 
+[ 𝐂𝐡𝐞𝐜𝐤 𝐨𝐮𝐭 𝐦𝐲 𝐡𝐨𝐫𝐫𝐨𝐫 𝐠𝐚𝐦𝐞 𝐜𝐥𝐢𝐩𝐬 𝐨𝐫 𝐬𝐦𝐭𝐡!! ] 
+
 𝓞fftab = slow response.
 </td>
 <td valign="middle" width="700">
