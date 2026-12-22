@@ -30,7 +30,7 @@ W2I cs im offtab alot
 𝓞fftab = slow response.
 </td>
 <td valign="middle" width="500">
-<img src="݂        ゜      ݁      ˖      ♡͝.gif" width="500">
+<img src="݂        ゜      ݁      ˖      ♡͝.gif" width="600">
 </td>
 </tr>
 </table>
