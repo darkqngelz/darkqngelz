@@ -2,7 +2,7 @@
 
 <table>
 <tr>
-<td valign="top" width="700">
+<td valign="top" width="900">
 
 `. co / qngellove`
 
