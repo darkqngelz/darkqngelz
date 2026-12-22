@@ -2,7 +2,7 @@
 
 <table>
 <tr>
-<td valign="top" width="500">
+<td valign="top" width="700">
 
 `. co / qngellove`
 
@@ -29,7 +29,7 @@ W2I cs im offtab alot
 
 𝓞fftab = slow response.
 </td>
-<td valign="middle" width="500">
+<td valign="middle" width="700">
 <img src="݂        ゜      ݁      ˖      ♡͝.gif" width="600">
 </td>
 </tr>
