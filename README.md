@@ -27,6 +27,7 @@ W2I cs im offtab alot
 
 𝓲 appreciate those who don't make me feel alone .  ♡
 
+Mostly IWEC unless a close friend.
 
 𝓞fftab = slow response.
 </td>
