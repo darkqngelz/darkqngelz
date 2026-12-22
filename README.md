@@ -8,7 +8,7 @@
 
 ---
 
-<img src="coffin.png" width="200" align="left">
+<img src="music.png" width="600" align="left">
 
 **𝓠ngel or Angel**  <img src="goth dividr.png" width="50">
 𝓗e / 𝓗im  .  
