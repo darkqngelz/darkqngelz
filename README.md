@@ -38,7 +38,7 @@
 
 <!-- MIDDLE LYRIC QUOTE -->
 ✳  
-🎵 *so black, black as it can be*  
+. *This goodbye , Is no.. surprise.*  
 **彼の冷たい手** *glimmering moonlight*
 
 <br>
