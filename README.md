@@ -37,7 +37,7 @@
 <br>
 
 <!-- MIDDLE LYRIC QUOTE -->
-✳  
+  
 . *This goodbye , Is no.. surprise.*  
 **彼の冷たい手** *glimmering moonlight*
 
@@ -61,7 +61,7 @@
 <td width="200" align="center" valign="middle">
 
 <!-- BOTTOM RIGHT CHARACTER IMAGE -->
-<img src="YOUR_BOTTOM_RIGHT_IMAGE_URL" width="180">
+<img src="zhongli.png" width="600">
 
 </td>
 </tr>
