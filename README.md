@@ -28,7 +28,7 @@
 *( matching w ) M!*  
 #01 *alnst fan* !  
 ✞
-
+𝓝ot really talkative at first.
 </td>
 </tr>
 <tr>
