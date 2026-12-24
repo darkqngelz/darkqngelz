@@ -45,13 +45,13 @@ my heart *is buried* in **𝓼orrow** ♡
 #1 *𝓲nteract* **Freely** ୨୧ **intp**  
 **adhd** 🎸 + . 𐙚 *social* **anxiety**  
 
-<img src="YOUR_STAMP_1_URL" width="110"> <img src="YOUR_STAMP_2_URL" width="110">
+<img src="lamp.png" width="110"> <img src="YOUR_STAMP_2_URL" width="110">
 
 </td>
 <td width="160" valign="middle" align="center">
 
 <!-- BOTTOM RIGHT CHIBI ART -->
-<img src="YOUR_RIGHT_CHIBI_URL" width="150">
+<img src="lamp.png" width="150">
 
 </td>
 </tr>
