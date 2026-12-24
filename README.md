@@ -5,7 +5,7 @@
 <td colspan="2" align="center">
 
 <!-- TOP SWIRLY LINE DIVIDER (Use an image, or keep the simple text wave below) -->
-<img src="YOUR_TOP_SWIRL_DIVIDER_URL" width="420">
+<img src="YOUR_TOP_SWIRL_DIVIDER_URL" width="600">
 
 </td>
 </tr>
@@ -13,7 +13,7 @@
 <td width="210" align="center" valign="middle">
 
 <!-- TOP LEFT SKETCH IMAGE -->
-<img src="zhongli 2.png" width="180">
+<img src="zhongli 2.png" width="600">
 
 </td>
 <td width="210" align="center" valign="middle">
