@@ -56,7 +56,8 @@
 *im good. int freely , hobbies r*  
 *drawing, gaming and violin. / *  
 *basketball / volleyball / soccer / gymnastics and etc. !! >.<*
-♡ ᴄʟᴏᴡɴᴇʀʏ , ᴋɪsᴜ , ᴍɪᴋᴇ , ᴇsʟɪ , ʀʏᴜ , ʀᴜʙʏ , ᴇʟɪᴀs , ᴋᴇɴᴊɪ , ᴄᴀʀsᴏɴ , sᴀᴍ , ᴅᴀɴɪᴀ , ғᴇʟɪx , ʟᴀɪᴋᴀ , ᴊɪᴀ , sᴏʟᴀ , ᴋᴇɪ , ᴡᴀʏɴᴇ ,
+                             ♡
+ ᴄʟᴏᴡɴᴇʀʏ , ᴋɪsᴜ , ᴍɪᴋᴇ , ᴇsʟɪ , ʀʏᴜ , ʀᴜʙʏ , ᴇʟɪᴀs , ᴋᴇɴᴊɪ , ᴄᴀʀsᴏɴ , sᴀᴍ , ᴅᴀɴɪᴀ , ғᴇʟɪx , ʟᴀɪᴋᴀ , ᴊɪᴀ , sᴏʟᴀ , ᴋᴇɪ , ᴡᴀʏɴᴇ ,
 known as zan/zandy . 
 
 </td>
