@@ -5,7 +5,7 @@
 <td colspan="2" align="center">
 
 <!-- TOP SWIRLY LINE DIVIDER (Use an image, or keep the simple text wave below) -->
-<img src="YOUR_TOP_SWIRL_DIVIDER_URL" width="600">
+<img src="divid (2).png" width="600">
 
 </td>
 </tr>
