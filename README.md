@@ -61,7 +61,7 @@
                         
                           ♡
  ᴄʟᴏᴡɴᴇʀʏ , ᴋɪsᴜ , ᴍɪᴋᴇ , ᴇsʟɪ , ʀʏᴜ , ʀᴜʙʏ , ᴇʟɪᴀs , ᴋᴇɴᴊɪ , ᴄᴀʀsᴏɴ , sᴀᴍ , ᴅᴀɴɪᴀ , ғᴇʟɪx , ʟᴀɪᴋᴀ , ᴊɪᴀ , sᴏʟᴀ , ᴋᴇɪ , ᴡᴀʏɴᴇ , ᴍᴇʀᴏ. ;
-known as Zan/Zandy/Zander. . 
+known as Zan
 
 </td>
 <td width="200" align="center" valign="middle">
