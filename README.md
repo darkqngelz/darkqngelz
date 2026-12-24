@@ -10,13 +10,13 @@
 </td>
 </tr>
 <tr>
-<td width="210" align="center" valign="middle">
+<td width="600" align="center" valign="middle">
 
 <!-- TOP LEFT SKETCH IMAGE -->
 <img src="zhongli 2.png" width="600">
 
 </td>
-<td width="210" align="center" valign="middle">
+<td width="600" align="center" valign="middle">
 
 <!-- TOP RIGHT BIO TEXT -->
 *Christmas*  
