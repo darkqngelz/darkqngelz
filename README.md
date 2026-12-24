@@ -5,7 +5,7 @@
 <td colspan="2" align="center">
 
 <!-- TOP HEADER & LACE DIVIDER -->
-<img src="divider (2).png" width="300">
+<img src="divid (2).png" width="300">
 
 </td>
 </tr>
@@ -33,7 +33,7 @@ he / him / angel &nbsp; 📓 #11/24/2026 *awake*
 <!-- MIDDLE QUOTE & WIDE BANNER -->
 my heart *is buried* in **𝓼orrow** ♡
 
-<img src="divider (2).png" width="300">
+<img src="divid (3).png" width="300">
 
 </td>
 </tr>
