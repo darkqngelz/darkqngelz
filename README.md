@@ -19,7 +19,7 @@
 <td width="600" align="center" valign="middle">
 
 <!-- TOP RIGHT BIO TEXT -->
-*Christmas*  
+*Summer*  
 ● . . . *july 16*  
 *male* ✩ *s-afk.*  
 
