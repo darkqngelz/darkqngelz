@@ -23,7 +23,7 @@
 he / him / angel &nbsp; 📓 #11/24/2026 *awake*  
 " **weeping angel ,** <img src="YOUR_MINI_STRIP_URL" width="75">  
 *𝓜atching* **wih Mike , Yay** "  
-**bisexual** &nbsp; trans &nbsp; 🪄 &nbsp; **enby** &nbsp; 𐙚  
+**bisexual** &nbsp; male &nbsp; 🪄 &nbsp; **enby** &nbsp; 𐙚  
 
 </td>
 </tr>
