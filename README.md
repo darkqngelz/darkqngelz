@@ -13,7 +13,7 @@
 <td width="160" valign="middle" align="center">
 
 <!-- LEFT CHIBI ART -->
-<img src="YOUR_LEFT_CHIBI_URL" width="150">
+<img src="zhongli 2.png" width="150">
 
 </td>
 <td width="260" valign="middle" align="left">
