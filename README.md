@@ -20,7 +20,7 @@
 
 <!-- TOP RIGHT BIO TEXT -->
 ε9 **𝓩an** ( 🤎 ᴗ͈ˬᴗ͈ ) **𝓐ngel** ୧3  
-he / hir / che &nbsp; 📓 #11/24/2026 *awake*  
+he / him / angel &nbsp; 📓 #11/24/2026 *awake*  
 " **weeping angel ,** <img src="YOUR_MINI_STRIP_URL" width="75">  
 *𝓜atching* **wih Mike , Yay** "  
 **bisexual** &nbsp; trans &nbsp; 🪄 &nbsp; **enby** &nbsp; 𐙚  
