@@ -13,7 +13,7 @@
 <td width="600" align="center" valign="middle">
 
 <!-- TOP LEFT SKETCH IMAGE -->
-<img src="zhongli 2.png" width="300">
+<img src="zhongli 2.png" width="600">
 
 </td>
 <td width="600" align="center" valign="middle">
