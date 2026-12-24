@@ -45,7 +45,7 @@ my heart *is buried* in **𝓼orrow** ♡
 #1 *𝓲nteract* **Freely** ୨୧ **intp**  
 **adhd** 🎸 + . 𐙚 *social* **anxiety**  
 
-<img src="zhongli.png" width="110"> <img src="YOUR_STAMP_2_URL" width="110">
+<img src="zhongli.png" width="110"> <img src="lamp.png" width="110">
 
 </td>
 <td width="160" valign="middle" align="center">
