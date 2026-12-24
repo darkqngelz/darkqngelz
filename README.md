@@ -59,7 +59,7 @@ my heart *is buried* in **𝓼orrow** ♡
 <td colspan="2" align="center">
 
 <!-- BOTTOM LACE BORDER -->
-<img src="YOUR_BOTTOM_LACE_BANNER_URL" width="420">
+<img src="zhong.png" width="420">
 
 </td>
 </tr>
