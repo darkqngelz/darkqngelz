@@ -2,47 +2,69 @@
 
 <table>
 <tr>
-<td valign="top" width="900">
+<td colspan="2" align="center">
 
-`. co / qngellove`
+<!-- TOP HEADER & LACE DIVIDER -->
+<img src="YOUR_TOP_HEADER_IMAGE_URL" width="420">
 
----
-
-<img src="kitty (4).png" width="800" align="left">
-
-**𝓠ngel or Angel**  <img src="soft wings.png" width="50">
-𝓗e / 𝓗im  .  
-[Deco my tree](https://decomytree.net/t/gnqddzjs) 🕸️ [Strawpage](https://zanys-info.straw.page/)  
-
-W2I cs im offtab alot
-<br clear="left">
-
----
-
- . 𝓦ith friends . Ponytown account.
-
-<br>
-
-*"𝔯𝔢𝔡 𝔟𝔩𝔢𝔢𝔡𝔦𝔫𝔤 𝔥𝔢𝔞𝔯𝔱s." . . .*
-
-𝓲 appreciate those who don't make me feel alone .  ♡
-
-Mostly IWEC/DNIUID unless a close friend.
-
-𝓞fftab = slow response.
 </td>
-<td valign="middle" width="700">
-<img src="݂        ゜      ݁      ˖      ♡͝.gif" width="600">
+</tr>
+<tr>
+<td width="160" valign="middle" align="center">
+
+<!-- LEFT CHIBI ART -->
+<img src="YOUR_LEFT_CHIBI_URL" width="150">
+
+</td>
+<td width="260" valign="middle" align="left">
+
+<!-- TOP RIGHT BIO TEXT -->
+ε9 **calsie** ( 🤎 ᴗ͈ˬᴗ͈ ) **callie** ୧3  
+he / hir / che &nbsp; 📓 3+1 *minor*  
+" **get up ,** <img src="YOUR_MINI_STRIP_URL" width="75">  
+*lets* **do this , loser** "  
+**bisexual** &nbsp; trans &nbsp; 🪄 &nbsp; **enby** &nbsp; 𐙚  
+
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+
+<!-- MIDDLE QUOTE & WIDE BANNER -->
+my heart *is buried* in **ness** ♡
+
+<img src="YOUR_WIDE_MIDDLE_BANNER_URL" width="420">
+
+</td>
+</tr>
+<tr>
+<td width="260" valign="middle" align="left">
+
+<!-- BOTTOM LEFT BIO TEXT & STAMP IMAGES -->
+‿୨ **chinese** && **singaporean**  
+#1 *shidou* **admirer** ୨୧ **intp**  
+**adhd** 🎸 + . 𐙚 *social* **anxiety**  
+
+<img src="YOUR_STAMP_1_URL" width="110"> <img src="YOUR_STAMP_2_URL" width="110">
+
+</td>
+<td width="160" valign="middle" align="center">
+
+<!-- BOTTOM RIGHT CHIBI ART -->
+<img src="YOUR_RIGHT_CHIBI_URL" width="150">
+
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+
+<!-- BOTTOM LACE BORDER -->
+<img src="YOUR_BOTTOM_LACE_BANNER_URL" width="420">
+
 </td>
 </tr>
 </table>
 
-<a href="(https://decomytree.net/t/gnqddzjs)"><kbd>&nbsp;&nbsp; <b>I N T &nbsp; F R E E L Y &nbsp; S-A F K </b> &nbsp;&nbsp;</kbd></a>
-
 </div>
-<img src="joy.webp" width="50">
-
-![၇ৎㅤ˖ㅤ࣪loves](https://komarev.com/ghpvc/?username=darkqngelz)
-
 
 
