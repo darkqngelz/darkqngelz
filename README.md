@@ -19,10 +19,10 @@
 <td width="260" valign="middle" align="left">
 
 <!-- TOP RIGHT BIO TEXT -->
-ε9 **calsie** ( 🤎 ᴗ͈ˬᴗ͈ ) **callie** ୧3  
-he / hir / che &nbsp; 📓 3+1 *minor*  
+ε9 **𝓩an** ( 🤎 ᴗ͈ˬᴗ͈ ) **𝓐ngel** ୧3  
+he / hir / che &nbsp; 📓 #11/24/2026 *awake*  
 " **get up ,** <img src="YOUR_MINI_STRIP_URL" width="75">  
-*lets* **do this , loser** "  
+*𝓜atching* **wih Mike , Yay** "  
 **bisexual** &nbsp; trans &nbsp; 🪄 &nbsp; **enby** &nbsp; 𐙚  
 
 </td>
@@ -31,7 +31,7 @@ he / hir / che &nbsp; 📓 3+1 *minor*
 <td colspan="2" align="center">
 
 <!-- MIDDLE QUOTE & WIDE BANNER -->
-my heart *is buried* in **ness** ♡
+my heart *is buried* in **𝓼orrow** ♡
 
 <img src="YOUR_WIDE_MIDDLE_BANNER_URL" width="420">
 
@@ -41,8 +41,8 @@ my heart *is buried* in **ness** ♡
 <td width="260" valign="middle" align="left">
 
 <!-- BOTTOM LEFT BIO TEXT & STAMP IMAGES -->
-‿୨ **chinese** && **singaporean**  
-#1 *shidou* **admirer** ୨୧ **intp**  
+‿୨ **American** && **etc**  
+#1 *𝓲nteract* **Freely** ୨୧ **intp**  
 **adhd** 🎸 + . 𐙚 *social* **anxiety**  
 
 <img src="YOUR_STAMP_1_URL" width="110"> <img src="YOUR_STAMP_2_URL" width="110">
