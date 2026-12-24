@@ -5,7 +5,7 @@
 <td colspan="2" align="center">
 
 <!-- TOP HEADER & LACE DIVIDER -->
-<img src="YOUR_TOP_HEADER_IMAGE_URL" width="420">
+<img src="divider (2).png" width="420">
 
 </td>
 </tr>
@@ -13,7 +13,7 @@
 <td width="160" valign="middle" align="center">
 
 <!-- LEFT CHIBI ART -->
-<img src="zhongli 2.png" width="150">
+<img src="zhongli 2.png" width="300">
 
 </td>
 <td width="260" valign="middle" align="left">
