@@ -1,7 +1,7 @@
 
 
 <!-- TOP RIGHT CHIBI ART -->
-<img src="YOUR_TOP_RIGHT_CHIBI_URL" width="170">
+<img src="red divider f.png" width="170">
 
 </td>
 </tr>
