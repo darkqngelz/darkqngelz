@@ -5,7 +5,7 @@
 <td width="210" align="center" valign="middle">
 
 <!-- TOP LEFT: CHIBI CHARACTER -->
-<img src="hi.png" width="500">
+<img src="hi.png" width="700">
 
 </td>
 <td width="500" align="center" valign="middle">
