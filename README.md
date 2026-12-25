@@ -28,7 +28,7 @@ text &nbsp;&nbsp; **text**
 *Whether pardoned or pitied.*
 
 </td>
-<td width="190" align="center" valign="middle">
+<td width="190" align="center" valign="center">
 
 <!-- BOTTOM RIGHT CHIBI DUO ART -->
 <img src="red divider f.png" width="400">
