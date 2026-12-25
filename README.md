@@ -11,7 +11,7 @@ $\color{#e07bd9}{\textsf{"Ill}}$  $\color{#b65fc8}{\textsf{break}}$   $\color{#8
 <img src="uni megi.png" width="600">
 
 <!-- SECOND QUOTE -->
-<p align="right">I wanna treat <font color="#8b949e">you</font> decently ! &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
+$\color{#e07bd9}{\textsf{"Holding}}$  $\color{#b65fc8}{\textsf{His}}$   $\color{#8548b0}{\textsf{cold}}$  $\color{#573299}{\textsf{hands}}$  $\color{#2c2181}{\textsf{with}}$ $\color{#131c69}{\textsf{mine~"}}$ 
 
 <!-- MIDDLE BIO & TAGS -->
 $\color{#b65fc8}{\textsf{𝒜𝓃}}$ $\color{#8548b0}{\textsf{𝑔𝑒𝓁}}$ &nbsp;&nbsp; ┼─ &nbsp;&nbsp; <font color="#8A2BE2">Semi</font> &nbsp; . &nbsp; A<font color="#8A2BE2">fk</font>  
