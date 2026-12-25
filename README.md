@@ -1,41 +1,69 @@
+<div align="center">
 
+<table>
+<tr>
+<td colspan="2" align="center">
 
-<!-- TOP RIGHT CHIBI ART -->
-<img src="red divider f.png" width="400">
+<!-- TOP HEADER & LACE DIVIDER -->
+<img src="YOUR_TOP_HEADER_IMAGE_URL" width="420">
+
+</td>
+</tr>
+<tr>
+<td width="160" valign="middle" align="center">
+
+<!-- LEFT CHIBI ART -->
+<img src="YOUR_LEFT_CHIBI_URL" width="150">
+
+</td>
+<td width="260" valign="middle" align="left">
+
+<!-- TOP RIGHT BIO TEXT -->
+ε9 **zan** ( 🤎 ᴗ͈ˬᴗ͈ ) **angel** ୧3  
+he / hir / che &nbsp; 📓 3+1   
+" **get up ,** <img src="YOUR_MINI_STRIP_URL" width="75">  
+ 
 
 </td>
 </tr>
 <tr>
 <td colspan="2" align="center">
 
+<!-- MIDDLE QUOTE & WIDE BANNER -->
+my heart *is buried* in **ness** ♡
 
-
-<!-- MIDDLE WIDE BANNER -->
-<img src="boothill red 2.png" width="300">
-
-<!-- LOWER BIO TEXT BLOCK & CLICKABLE PLAYLIST -->
-text &nbsp;&nbsp; **text**  
-**text** kinnie &nbsp; ⋆ &nbsp; **[playlist](YOUR_PLAYLIST_LINK_HERE)**  
+<img src="YOUR_WIDE_MIDDLE_BANNER_URL" width="420">
 
 </td>
 </tr>
 <tr>
-<td width="230" align="center" valign="middle">
+<td width="260" valign="middle" align="left">
 
-<!-- BOTTOM LEFT CURSIVE LYRIC QUOTE -->
-*Lyrics from "Farewell"*  
-*Glimpsing my own end,*  
-*Whether pardoned or pitied.*
+<!-- BOTTOM LEFT BIO TEXT & STAMP IMAGES -->
+‿୨ text && text  
+#1 *shidou* **admirer** ୨୧ **intp**  
+**adhd** 🎸 + . 𐙚 *social* **anxiety**  
+
+<img src="YOUR_STAMP_1_URL" width="110"> <img src="YOUR_STAMP_2_URL" width="110">
 
 </td>
-<td width="190" align="center" valign="center">
+<td width="160" valign="middle" align="center">
 
-<!-- BOTTOM RIGHT CHIBI DUO ART -->
-<img src="red divider f.png" width="400">
+<!-- BOTTOM RIGHT CHIBI ART -->
+<img src="YOUR_RIGHT_CHIBI_URL" width="150">
 
 </td>
 </tr>
 <tr>
 <td colspan="2" align="center">
+
+<!-- BOTTOM LACE BORDER -->
+<img src="YOUR_BOTTOM_LACE_BANNER_URL" width="420">
+
+</td>
+</tr>
+</table>
+
+</div>
 
 
