@@ -26,12 +26,6 @@ masc terms
 
 americ &nbsp; , &nbsp;  low energy
 
-</td>
-</tr>
-<tr>
-<td width="210" align="center" valign="middle">
-
-<!-- BOTTOM LEFT: SYMBOLS & TRAITS -->
 ᵛ &nbsp; ε𐙚 . &nbsp; ˚ &nbsp; ʚ♡ɞ  
 
 <br>
