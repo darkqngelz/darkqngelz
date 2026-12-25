@@ -18,7 +18,7 @@ $\color{#ffffff}{\textsf{"Holding}}$  $\color{#bfbfbf}{\textsf{His}}$   $\color{
 $\color{#ffffff}{\textsf{𝒜𝓃}}$ $\color{#bfbfbf}{\textsf{𝑔𝑒𝓁}}$ &nbsp;&nbsp; ┼─ &nbsp;&nbsp; <font color="#8A2BE2">Semi</font> &nbsp; . &nbsp; A<font color="#8A2BE2">fk</font>  
 ♡ . &nbsp; . &nbsp; $\color{#7f7f7f}{\textsf{He}}$ $\color{#404040}{\textsf{Him}}$ &nbsp; <font color="#8b949e"><u>Int freely </u></font>  
 Friendly &nbsp; ✕ &nbsp; <font color="#8b949e">𝓜!!</font> &nbsp;   
-$\color{#8A2BE2}{\textsf{｡ ˚ ︶︶ꔫ︶︶‌ ₊ ˚ ︶︶ꔫ︶︶‌ ｡˚}}$
+  $\color{#bfbfbf}{\textsf{｡ ˚ ︶︶ꔫ︶︶‌ ₊ ˚ ˚}}$   $\color{#7f7f7f}{\textsf{｡ ˚ ︶︶ꔫ︶︶‌ ₊ ˚ ˚}}$
 </td>
 </tr>
 <tr>
