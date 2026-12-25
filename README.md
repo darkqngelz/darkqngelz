@@ -32,7 +32,7 @@ text &nbsp;&nbsp; **text**
 <td width="190" align="center" valign="middle">
 
 <!-- BOTTOM RIGHT CHIBI DUO ART -->
-<img src="YOUR_BOTTOM_CHIBI_DUO_URL" width="175">
+<img src="red divider f.png" width="175">
 
 </td>
 </tr>
