@@ -8,7 +8,7 @@
 <p align="left">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; I'll compliment <font color="#8b949e">you</font> frequently. . . ♡</p>
 
 <!-- MAIN CENTER ILLUSTRATION -->
-<img src="unicorn megumi.png" width="300">
+<img src="uni megi.png" width="300">
 
 <!-- SECOND QUOTE -->
 <p align="right">I wanna treat <font color="#8b949e">you</font> decently ! &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
