@@ -6,7 +6,7 @@
 
 <!-- LEFT SIDE: CHARACTER SKETCH -->
 
-<img src=" okpng" width="600">
+<img src="ok divid.png" width="600">
 <img src="ok,,.png" width="600">
 </td>
 <td width="600" align="left" valign="middle">
