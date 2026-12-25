@@ -5,10 +5,7 @@
 <td width="600" align="center" valign="middle">
 
 <!-- LEFT SIDE: CHARACTER SKETCH -->
-
-<img src="ok divid.png" width="500">
 <img src="ok,,.png" width="400">
-<img src="ok divid.png" width="500">
 </td>
 <td width="600" align="left" valign="middle">
 
