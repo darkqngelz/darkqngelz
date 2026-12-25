@@ -1,7 +1,7 @@
 
 
 <!-- TOP LEFT: LARGE CHARACTER ART -->
-<img src="ok,,.png" width="195">
+<img src="ok,,.png" width="800">
 
 </td>
 <td width="210" align="center" valign="middle">
