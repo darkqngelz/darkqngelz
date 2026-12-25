@@ -34,7 +34,8 @@ Friendly &nbsp; ✕ &nbsp; <font color="#8b949e">𝓜</font> &nbsp; <3
 
 <u>[MERRY](YOUR_URL_1)</u> &nbsp; <font color="#8b949e">[STRAWPAGE](https://zanys-info.straw.page/)</font> &nbsp; <u>[CHRISTMAS](YOUR_URL_3)</u>
 
-This README is a wip so it'll take a bit for me to finish
+$\color{#e07bd9}{\textsf{"Clueless , Mike , Kisu , Ryu , Esli , Mero , Sam , Sola , Wumbl , Shig , }}$  $\color{#b65fc8}{\textsf{Carson , Kenji , Elias , Wayne , Kei , }}$   $\color{#8548b0}{\textsf{Dania , Felix ,  Des , Dot , Xavian , Judy , Mya , }}$  $\color{#573299}{\textsf{Devyn , Manon , Aden , Emily , Abel , August , Angel ,  Julian , Carman , Runt , Yuki , Melody , }}$  $\color{#2c2181}{\textsf{with}}$ $\color{#131c69}{\textsf{all}}$ $\color{#e07bd9}{\textsf{Peyton , Patricia , Maxi , Alexandra , Hailey , Chalil , Loveli , }}$ $\color{#b65fc8}{\textsf{Arzana , Another Angel , Zoey. }}$ $\color{#8548b0}{\textsf{carry."}}$
+
 </td>
 </tr>
 </table>
