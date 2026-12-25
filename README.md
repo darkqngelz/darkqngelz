@@ -32,7 +32,7 @@ Wip Wip &nbsp; ✕ &nbsp; <font color="#8b949e">text</font> &nbsp; 🕶️
 <!-- BOTTOM RIGHT: MINI CHARACTERS & CLICKABLE LINKS -->
 <img src="megumi.png" width="500">
 
-<u>[LINK](YOUR_URL_1)</u> &nbsp; <font color="#8b949e">[STRAWPAGE](https://zanys-info.straw.page/)</font> &nbsp; <u>[LINK](YOUR_URL_3)</u>
+<u>[MERRY](YOUR_URL_1)</u> &nbsp; <font color="#8b949e">[STRAWPAGE](https://zanys-info.straw.page/)</font> &nbsp; <u>[CHRISTMAS](YOUR_URL_3)</u>
 
 </td>
 </tr>
