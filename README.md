@@ -12,11 +12,11 @@ $\color{#ffffff}{\textsf{"Ill}}$  $\color{#bfbfbf}{\textsf{break}}$   $\color{#7
 <img src="idek.png" width="600">
 
 <!-- SECOND QUOTE -->
-$\color{#e07bd9}{\textsf{"Holding}}$  $\color{#b65fc8}{\textsf{His}}$   $\color{#8548b0}{\textsf{cold}}$  $\color{#573299}{\textsf{hands}}$  $\color{#2c2181}{\textsf{with}}$ $\color{#131c69}{\textsf{mine~"}}$ 
+$\color{#ffffff}{\textsf{"Holding}}$  $\color{#bfbfbf}{\textsf{His}}$   $\color{#7f7f7f}{\textsf{cold}}$  $\color{#404040}{\textsf{hands}}$  $\color{#000000}{\textsf{with}}$ $\color{#ffffff}{\textsf{mine~"}}$ 
 
 <!-- MIDDLE BIO & TAGS -->
-$\color{#b65fc8}{\textsf{𝒜𝓃}}$ $\color{#8548b0}{\textsf{𝑔𝑒𝓁}}$ &nbsp;&nbsp; ┼─ &nbsp;&nbsp; <font color="#8A2BE2">Semi</font> &nbsp; . &nbsp; A<font color="#8A2BE2">fk</font>  
-♡ . &nbsp; . &nbsp; $\color{#573299}{\textsf{He}}$ $\color{#2c2181}{\textsf{Him}}$ &nbsp; <font color="#8b949e"><u>Int freely </u></font>  
+$\color{#ffffff}{\textsf{𝒜𝓃}}$ $\color{#bfbfbf}{\textsf{𝑔𝑒𝓁}}$ &nbsp;&nbsp; ┼─ &nbsp;&nbsp; <font color="#8A2BE2">Semi</font> &nbsp; . &nbsp; A<font color="#8A2BE2">fk</font>  
+♡ . &nbsp; . &nbsp; $\color{#7f7f7f}{\textsf{He}}$ $\color{#404040}{\textsf{Him}}$ &nbsp; <font color="#8b949e"><u>Int freely </u></font>  
 Friendly &nbsp; ✕ &nbsp; <font color="#8b949e">𝓜!!</font> &nbsp;   
 $\color{#8A2BE2}{\textsf{｡ ˚ ︶︶ꔫ︶︶‌ ₊ ˚ ︶︶ꔫ︶︶‌ ｡˚}}$
 </td>
