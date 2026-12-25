@@ -24,7 +24,3 @@
 </tr>
 </table>
 
-</div>
-$$ {\color{red}Red}hello $$
-$$ {\color{green}Green} $$
-$$ {\color{blue}Blue} $$
