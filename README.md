@@ -12,7 +12,7 @@
 <!-- RIGHT SIDE: BIO TEXT -->
 <font size="4">
 &nbsp; ε &nbsp;&nbsp; $\color{#FAFBFF}{\textsf{Angel}}$ &nbsp;&nbsp; + &nbsp;&nbsp; $\color{#C9BAFF}{\textsf{zan}}$
-&nbsp;  $\color{#C9BAFF}{\textsf{he}}$ ⁾ $\color{#833B95}{\textsf{him}}$ &nbsp;&nbsp; ✿ &nbsp;&nbsp; *he / him*<br>
+&nbsp;  $\color{#FAFBFF}{\textsf{he}}$ ⁾ $\color{#833B95}{\textsf{him}}$ &nbsp;&nbsp; ✿ &nbsp;&nbsp; *he / him*<br>
 &nbsp; <u>masc</u> &nbsp; ៖ &nbsp;  july 16 &nbsp; ₉<br>
 <br>
 &nbsp; int &nbsp; ∮ &nbsp; semi afk<br>
