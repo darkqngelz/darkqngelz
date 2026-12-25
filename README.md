@@ -2,13 +2,13 @@
 
 <table>
 <tr>
-<td width="500" align="center" valign="middle">
+<td width="600" align="center" valign="middle">
 
 <!-- LEFT SIDE: CHARACTER SKETCH -->
-<img src="no.png" width="500">
+<img src="ok,,.png" width="600">
 
 </td>
-<td width="500" align="left" valign="middle">
+<td width="600" align="left" valign="middle">
 
 <!-- RIGHT SIDE: BIO TEXT -->
 <font size="4">
