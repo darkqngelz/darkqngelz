@@ -12,7 +12,7 @@
 text  
 
 <!-- MIDDLE WIDE BANNER -->
-<img src="boothill red.png" width="600">
+<img src="boothill red.png" width="500">
 
 <!-- LOWER BIO TEXT BLOCK & CLICKABLE PLAYLIST -->
 text &nbsp;&nbsp; **text**  
