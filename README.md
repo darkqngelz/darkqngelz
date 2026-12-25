@@ -4,7 +4,7 @@
 <img src="boothill red.png" width="700">
 
 </td>
-<td width="700" align="center" valign="middle">
+<td width="500" align="center" valign="middle">
 
 <!-- TOP RIGHT: NAME, PRONOUNS & IDENTITY -->
 • &nbsp; **angel** &nbsp; or &nbsp; <u>zan</u>  
