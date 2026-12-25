@@ -7,12 +7,12 @@
 <td width="210" align="center" valign="middle">
 
 <!-- TOP RIGHT: PRONOUNS & IDENTITY -->
-<font size="5"><i>they</i></font> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <font size="5"><i>them</i></font>  
+<font size="5"><i>He</i></font> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <font size="5"><i>Him</i></font>  
 
 ︶︶  
 
-<font size="5"><i>Acespec</i></font> ✧  
+<font size="5"><i>Male</i></font> ✧  
 
 </td>
 </tr>
