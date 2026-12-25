@@ -2,24 +2,50 @@
 
 <table>
 <tr>
-<td width="600" align="center" valign="middle">
+<td colspan="2" align="center">
 
-<!-- LEFT SIDE: CHARACTER SKETCH -->
-<img src="ok,,.png" width="400">
+<!-- TOP LACE & RIBBON BORDER (Optional image, or delete this row) -->
+<img src="YOUR_TOP_LACE_RIBBON_URL" width="420">
+
 </td>
-<td width="600" align="left" valign="middle">
+</tr>
+<tr>
+<td width="210" align="center" valign="middle">
 
-<!-- RIGHT SIDE: BIO TEXT -->
-<div align="center">
+<!-- TOP LEFT: LARGE CHARACTER ART -->
+<img src="ok,,.png" width="195">
 
-<!-- RIGHT SIDE: BIO TEXT -->
-<font size="4">
-&nbsp; ε &nbsp;&nbsp; angel &nbsp;&nbsp; + &nbsp;&nbsp; <u>zan</u> ₊<br>
-&nbsp; he ⁾ him &nbsp;&nbsp; ✿ &nbsp;&nbsp; angel / wings <br>
-&nbsp; <u>masc</u> &nbsp; ៖ &nbsp; july 16 &nbsp; ₉<br>
+</td>
+<td width="210" align="center" valign="middle">
+
+<!-- TOP RIGHT: PRONOUNS & IDENTITY -->
+<font size="5"><i>he</i></font> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <font size="5"><i>him</i></font>  
+
+︶︶  
+
+<font size="5"><i>Acespec</i></font> ✧  
+
+</td>
+</tr>
+<tr>
+<td width="210" align="center" valign="middle">
+
+<!-- BOTTOM LEFT: NAME, AGE & ORIENTATION -->
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <font size="5"><i>Angel</i></font>  
 <br>
-&nbsp; bi &nbsp; ∮ &nbsp; masc <br>
-&nbsp; ameri &nbsp;&nbsp; ══ &nbsp;&nbsp; ( awake )<br>
-&nbsp; Ꮘ &nbsp; byi & dni ۫ (WIP)
+<font size="4"><i>14</i></font> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  
+<br>
+**omni** ɪ  
 
-$\color{#000000}{\textsf{Black}}$
+</td>
+<td width="210" align="center" valign="middle">
+
+<!-- BOTTOM RIGHT: CHIBI CHARACTER ART -->
+<img src="YOUR_BOTTOM_RIGHT_CHIBI_URL" width="185">
+
+</td>
+</tr>
+</table>
+
+</div>
