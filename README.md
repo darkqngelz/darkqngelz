@@ -11,7 +11,7 @@
 
 <!-- RIGHT SIDE: BIO TEXT -->
 <font size="4">
-&nbsp; ε &nbsp;&nbsp; angel &nbsp;&nbsp; + &nbsp;&nbsp; <u>zan</u> ₊<br>
+&nbsp; ε &nbsp;&nbsp; $\color{#FAFBFF}{\textsf{Angel}}$ &nbsp;&nbsp; + &nbsp;&nbsp; $\color{#C9BAFF}{\textsf{zan}}$
 &nbsp;  he ⁾ him &nbsp;&nbsp; ✿ &nbsp;&nbsp; *he / him*<br>
 &nbsp; <u>masc</u> &nbsp; ៖ &nbsp;  july 16 &nbsp; ₉<br>
 <br>
@@ -24,4 +24,4 @@
 </tr>
 </table>
 
-$\color{#F0F8FF}{\textsf{Alice Blue}}$
+$\color{#000000}{\textsf{Black}}$
