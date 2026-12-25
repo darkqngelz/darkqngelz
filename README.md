@@ -1,39 +1,67 @@
+<div align="center">
 
+<table>
+<tr>
+<td colspan="2" align="center">
 
-<!-- TOP LEFT: CHIBI CHARACTER -->
-<img src="boothill red.png" width="700">
+<!-- TOP STRIPED LACE HEADER -->
+<img src="YOUR_TOP_LACE_HEADER_URL" width="420">
 
 </td>
-<td width="500" align="center" valign="middle">
+</tr>
+<tr>
+<td width="210" align="center" valign="middle">
 
-<!-- TOP RIGHT: NAME, PRONOUNS & IDENTITY -->
-• &nbsp; **angel** &nbsp; or &nbsp; <u>zan</u>  
+<!-- TOP LEFT HEART FRAME IMAGE -->
+<img src="YOUR_HEART_FRAME_IMAGE_URL" width="180">
 
-<br>
+</td>
+<td width="210" align="center" valign="middle">
 
-ε &nbsp; **he** &nbsp;&nbsp; him &nbsp; 3  
-masc terms  
+<!-- TOP RIGHT CHIBI ART -->
+<img src="YOUR_TOP_RIGHT_CHIBI_URL" width="170">
 
-<br>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
 
-**bis** &nbsp; & &nbsp; **Merry christmas**  
+<!-- UPPER BIO TEXT BLOCK -->
+text  
 
-<br>
+<!-- MIDDLE WIDE BANNER -->
+<img src="YOUR_MIDDLE_WIDE_BANNER_URL" width="420">
 
-americ &nbsp; , &nbsp;  low energy
+<!-- LOWER BIO TEXT BLOCK & CLICKABLE PLAYLIST -->
+text &nbsp;&nbsp; **text**  
+**text** kinnie &nbsp; ⋆ &nbsp; **[playlist](YOUR_PLAYLIST_LINK_HERE)**  
 
-ᵛ &nbsp; ε𐙚 . &nbsp; ˚ &nbsp; ʚ♡ɞ  
+</td>
+</tr>
+<tr>
+<td width="230" align="left" valign="middle">
 
-<br>
+<!-- BOTTOM LEFT CURSIVE LYRIC QUOTE -->
+*Lyrics from "Farewell"*  
+*Glimpsing my own end,*  
+*Whether pardoned or pitied.*
 
-<u>zodiac</u> &nbsp; ♡ &nbsp; cancer 
+</td>
+<td width="190" align="center" valign="middle">
 
-<br>
+<!-- BOTTOM RIGHT CHIBI DUO ART -->
+<img src="YOUR_BOTTOM_CHIBI_DUO_URL" width="175">
 
-**heavy** &nbsp; introvert 
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
 
-<br>
+<!-- BOTTOM STRIPED LACE FOOTER -->
+<img src="YOUR_BOTTOM_LACE_FOOTER_URL" width="420">
 
-**semi** &nbsp; . &nbsp; afk
+</td>
+</tr>
+</table>
 
-
+</div>
