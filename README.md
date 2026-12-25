@@ -25,6 +25,6 @@
 </table>
 
 </div>
-$$ {\color{red}Red} $$
+$$ {\color{red}Red}hello $$
 $$ {\color{green}Green} $$
 $$ {\color{blue}Blue} $$
