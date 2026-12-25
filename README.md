@@ -5,10 +5,10 @@
 <td width="210" align="center" valign="middle">
 
 <!-- TOP LEFT: CHIBI CHARACTER -->
-<img src="hi.png" width="180">
+<img src="hi.png" width="500">
 
 </td>
-<td width="210" align="center" valign="middle">
+<td width="500" align="center" valign="middle">
 
 <!-- TOP RIGHT: NAME, PRONOUNS & IDENTITY -->
 • &nbsp; **qngel** &nbsp; or &nbsp; <u>angel</u>  
@@ -46,10 +46,10 @@ asian &nbsp; , &nbsp; 12/24/26
 **int freely** &nbsp; . &nbsp; low energy
 
 </td>
-<td width="210" align="center" valign="middle">
+<td width="500" align="center" valign="middle">
 
 <!-- BOTTOM RIGHT: KEYCHAIN / CHARM GRAPHIC -->
-<img src="no.png" width="180">
+<img src="no.png" width="500">
 
 </td>
 </tr>
