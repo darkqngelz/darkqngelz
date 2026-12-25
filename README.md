@@ -6,7 +6,7 @@
 
   $\color{#8A2BE2}{\textsf{｡ ˚ ︶︶ꔫ︶︶‌ ₊ ˚ ︶︶ꔫ︶︶‌ ｡˚}}$
 <!-- TOP QUOTE -->
-$\color{#e07bd9}{\textsf{"Ill}}$  $\color{#b65fc8}{\textsf{break}}$   $\color{#8548b0}{\textsf{your}}$  $\color{#573299}{\textsf{bones}}$  $\color{#2c2181}{\textsf{with}}$ $\color{#131c69}{\textsf{all}}$ $\color{#e07bd9}{\textsf{the}}$ $\color{#b65fc8}{\textsf{love i }}$ $\color{#8548b0}{\textsf{carry."}}$
+$\color{#ffffff}{\textsf{"Ill}}$  $\color{#bfbfbf}{\textsf{break}}$   $\color{#7f7f7f}{\textsf{your}}$  $\color{#404040}{\textsf{bones}}$  $\color{#000000}{\textsf{with}}$ $\color{#ffffff}{\textsf{all}}$ $\color{#bfbfbf}{\textsf{the}}$ $\color{#7f7f7f}{\textsf{love i }}$ $\color{#404040}{\textsf{carry."}}$
 
 <!-- MAIN CENTER ILLUSTRATION -->
 <img src="idek.png" width="600">
