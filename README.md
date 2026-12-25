@@ -30,7 +30,7 @@ text text &nbsp; ✕ &nbsp; <font color="#8b949e">text</font> &nbsp; 🕶️
 <td width="400" align="center" valign="middle">
 
 <!-- BOTTOM RIGHT: MINI CHARACTERS & CLICKABLE LINKS -->
-<img src="chibi rui.png" width="200">
+<img src="megumi.png" width="200">
 
 <u>[LINK](YOUR_URL_1)</u> &nbsp; <font color="#8b949e">[LINK](YOUR_URL_2)</font> &nbsp; <u>[LINK](YOUR_URL_3)</u>
 
