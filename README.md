@@ -24,7 +24,7 @@ masc terms
 
 <br>
 
-asian &nbsp; , &nbsp; minor  
+asian &nbsp; , &nbsp;  
 
 </td>
 </tr>
