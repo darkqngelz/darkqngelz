@@ -46,14 +46,4 @@ americ &nbsp; , &nbsp;  low energy
 
 **semi** &nbsp; . &nbsp; afk
 
-</td>
-<td width="210" align="center" valign="middle">
 
-<!-- BOTTOM RIGHT: KEYCHAIN / CHARM GRAPHIC -->
-<img src="boothill red (2).png" width="180">
-
-</td>
-</tr>
-</table>
-
-</div>
