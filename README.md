@@ -5,7 +5,7 @@
 <td colspan="2" align="center">
 
 <!-- TOP QUOTE -->
-<p align="left">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; I'll compliment <font color="#8b949e">you</font> frequently. . . ♡</p>
+$\color{#e07bd9}{\textsf{Ill}}$  $\color{#b65fc8}{\textsf{break}}$   $\color{#8548b0}{\textsf{your}}$  $\color{#573299}{\textsf{bones}}$  $\color{#2c2181}{\textsf{with}}$ $\color{#131c69}{\textsf{all}}$ $\color{#e07bd9}{\textsf{the}}$ $\color{#b65fc8}{\textsf{love i }}$ $\color{#8548b0}{\textsf{carry.}}$
 
 <!-- MAIN CENTER ILLUSTRATION -->
 <img src="uni megi.png" width="600">
