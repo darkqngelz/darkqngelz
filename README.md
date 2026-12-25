@@ -20,7 +20,7 @@ text &nbsp;&nbsp; **text**
 </td>
 </tr>
 <tr>
-<td width="230" align="left" valign="middle">
+<td width="230" align="center" valign="middle">
 
 <!-- BOTTOM LEFT CURSIVE LYRIC QUOTE -->
 *Lyrics from "Farewell"*  
