@@ -12,7 +12,7 @@
 
 <!-- RIGHT SIDE: BIO TEXT -->
 <font size="4">
-&nbsp; ε &nbsp;&nbsp; angel &nbsp;&nbsp; + &nbsp;&nbsp; <u>aya</u> ₊<br>
+&nbsp; ε &nbsp;&nbsp; angel &nbsp;&nbsp; + &nbsp;&nbsp; <u>zan</u> ₊<br>
 &nbsp;  he ⁾ him &nbsp;&nbsp; ✿ &nbsp;&nbsp; *he / him*<br>
 &nbsp; <u>masc</u> &nbsp; ៖ &nbsp;  july 16 &nbsp; ₉<br>
 <br>
