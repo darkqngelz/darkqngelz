@@ -2,47 +2,55 @@
 
 <table>
 <tr>
-<td colspan="2" align="center">
+<td width="210" align="center" valign="middle">
 
-<!-- TOP LACE & RIBBON BORDER (Optional image, or delete this row) -->
-<img src="boothill red.png" width="420">
+<!-- TOP LEFT: CHIBI CHARACTER -->
+<img src="boothill red.png" width="180">
+
+</td>
+<td width="210" align="center" valign="middle">
+
+<!-- TOP RIGHT: NAME, PRONOUNS & IDENTITY -->
+• &nbsp; **angel** &nbsp; or &nbsp; <u>zan</u>  
+
+<br>
+
+ε &nbsp; **he** &nbsp;&nbsp; him &nbsp; 3  
+masc terms  
+
+<br>
+
+**bis** &nbsp; & &nbsp; **Merry christmas**  
+
+<br>
+
+asian &nbsp; , &nbsp; minor  
 
 </td>
 </tr>
 <tr>
 <td width="210" align="center" valign="middle">
 
-<!-- TOP LEFT: LARGE CHARACTER ART -->
-<img src="boothill red (2).png" width="195">
+<!-- BOTTOM LEFT: SYMBOLS & TRAITS -->
+ᵛ &nbsp; ε𐙚 . &nbsp; ˚ &nbsp; ʚ♡ɞ  
 
-</td>
-<td width="210" align="center" valign="middle">
-
-<!-- TOP RIGHT: PRONOUNS & IDENTITY -->
-<font size="5"><i>he</i></font> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <font size="5"><i>him</i></font>  
-
-︶︶  
-
-<font size="5"><i>Male</i></font> ✧  
-
-</td>
-</tr>
-<tr>
-<td width="210" align="center" valign="middle">
-
-<!-- BOTTOM LEFT: NAME, AGE & ORIENTATION -->
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <font size="5"><i>Malmo</i></font>  
 <br>
-<font size="4"><i>11/24/26</i></font> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  
+
+<u>zodiac</u> &nbsp; ♡ &nbsp; cancer 
+
 <br>
-**bi** ɪ  
+
+**heavy** &nbsp; introvert 
+
+<br>
+
+**semi** &nbsp; . &nbsp; afk
 
 </td>
 <td width="210" align="center" valign="middle">
 
-<!-- BOTTOM RIGHT: CHIBI CHARACTER ART -->
-<img src="YOUR_BOTTOM_RIGHT_CHIBI_URL" width="185">
+<!-- BOTTOM RIGHT: KEYCHAIN / CHARM GRAPHIC -->
+<img src="boothill red (2).png" width="180">
 
 </td>
 </tr>
