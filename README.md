@@ -5,7 +5,7 @@
 <td width="210" align="center" valign="middle">
 
 <!-- TOP LEFT: CHIBI CHARACTER -->
-<img src="YOUR_TOP_LEFT_CHIBI_URL" width="180">
+<img src="hi.png" width="180">
 
 </td>
 <td width="210" align="center" valign="middle">
@@ -49,7 +49,7 @@ asian &nbsp; , &nbsp; 12/24/26
 <td width="210" align="center" valign="middle">
 
 <!-- BOTTOM RIGHT: KEYCHAIN / CHARM GRAPHIC -->
-<img src="YOUR_BOTTOM_RIGHT_CHARM_URL" width="180">
+<img src="no.png" width="180">
 
 </td>
 </tr>
