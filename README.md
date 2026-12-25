@@ -39,11 +39,4 @@ text &nbsp;&nbsp; **text**
 <tr>
 <td colspan="2" align="center">
 
-<!-- BOTTOM STRIPED LACE FOOTER -->
-<img src="YOUR_BOTTOM_LACE_FOOTER_URL" width="420">
 
-</td>
-</tr>
-</table>
-
-</div>
