@@ -34,6 +34,7 @@ Wip Wip &nbsp; ✕ &nbsp; <font color="#8b949e">text</font> &nbsp; 🕶️
 
 <u>[MERRY](YOUR_URL_1)</u> &nbsp; <font color="#8b949e">[STRAWPAGE](https://zanys-info.straw.page/)</font> &nbsp; <u>[CHRISTMAS](YOUR_URL_3)</u>
 
+This README is a wip so it'll take a bit for me to finish
 </td>
 </tr>
 </table>
