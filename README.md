@@ -25,3 +25,6 @@
 </table>
 
 </div>
+$$ {\color{red}Red} $$
+$$ {\color{green}Green} $$
+$$ {\color{blue}Blue} $$
