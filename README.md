@@ -8,7 +8,7 @@
 <img src="hi.png" width="700">
 
 </td>
-<td width="500" align="center" valign="middle">
+<td width="600" align="center" valign="middle">
 
 <!-- TOP RIGHT: NAME, PRONOUNS & IDENTITY -->
 • &nbsp; **qngel** &nbsp; or &nbsp; <u>angel</u>  
