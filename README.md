@@ -4,7 +4,7 @@
 <tr>
 <td colspan="2" align="center">
 
-  $\color{#8A2BE2}{\textsf{｡ ˚ ︶︶ꔫ︶︶‌ ₊ ˚ ︶︶ꔫ︶︶‌ ｡˚}}$
+  $\color{#bfbfbf}{\textsf{｡ ˚ ︶︶ꔫ︶︶‌ ₊ ˚ ˚}}$   $\color{#7f7f7f}{\textsf{｡ ˚ ︶︶ꔫ︶︶‌ ₊ ˚ ˚}}$
 <!-- TOP QUOTE -->
 $\color{#ffffff}{\textsf{"Ill}}$  $\color{#bfbfbf}{\textsf{break}}$   $\color{#7f7f7f}{\textsf{your}}$  $\color{#404040}{\textsf{bones}}$  $\color{#000000}{\textsf{with}}$ $\color{#ffffff}{\textsf{all}}$ $\color{#bfbfbf}{\textsf{the}}$ $\color{#7f7f7f}{\textsf{love i }}$ $\color{#404040}{\textsf{carry."}}$
 
