@@ -8,8 +8,7 @@
 <tr>
 <td colspan="2" align="center">
 
-<!-- UPPER BIO TEXT BLOCK -->
-text  
+
 
 <!-- MIDDLE WIDE BANNER -->
 <img src="boothill red 2.png" width="600">
