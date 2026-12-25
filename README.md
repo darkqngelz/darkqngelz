@@ -1,8 +1,4 @@
-<div align="center">
 
-<table>
-<tr>
-<td width="700" align="center" valign="middle">
 
 <!-- TOP LEFT: CHIBI CHARACTER -->
 <img src="boothill red.png" width="700">
