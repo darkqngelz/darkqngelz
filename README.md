@@ -9,7 +9,7 @@
 $\color{#e07bd9}{\textsf{"Ill}}$  $\color{#b65fc8}{\textsf{break}}$   $\color{#8548b0}{\textsf{your}}$  $\color{#573299}{\textsf{bones}}$  $\color{#2c2181}{\textsf{with}}$ $\color{#131c69}{\textsf{all}}$ $\color{#e07bd9}{\textsf{the}}$ $\color{#b65fc8}{\textsf{love i }}$ $\color{#8548b0}{\textsf{carry."}}$
 
 <!-- MAIN CENTER ILLUSTRATION -->
-<img src="light megmi.png" width="600">
+<img src="so neonn.png" width="600">
 
 <!-- SECOND QUOTE -->
 $\color{#e07bd9}{\textsf{"Holding}}$  $\color{#b65fc8}{\textsf{His}}$   $\color{#8548b0}{\textsf{cold}}$  $\color{#573299}{\textsf{hands}}$  $\color{#2c2181}{\textsf{with}}$ $\color{#131c69}{\textsf{mine~"}}$ 
