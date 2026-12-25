@@ -30,7 +30,7 @@ text text &nbsp; ✕ &nbsp; <font color="#8b949e">text</font> &nbsp; 🕶️
 <td width="200" align="center" valign="middle">
 
 <!-- BOTTOM RIGHT: MINI CHARACTERS & CLICKABLE LINKS -->
-<img src="YOUR_MINI_CHARACTERS_URL" width="140">
+<img src="boothill red 2.png" width="140">
 
 <u>[LINK](YOUR_URL_1)</u> &nbsp; <font color="#8b949e">[LINK](YOUR_URL_2)</font> &nbsp; <u>[LINK](YOUR_URL_3)</u>
 
