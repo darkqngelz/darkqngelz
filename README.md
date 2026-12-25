@@ -4,6 +4,7 @@
 <tr>
 <td colspan="2" align="center">
 
+  $\color{#8A2BE2}{\textsf{｡ ˚ ︶︶ꔫ︶︶‌ ₊ ˚ ︶︶ꔫ︶︶‌ ｡˚}}$
 <!-- TOP QUOTE -->
 $\color{#e07bd9}{\textsf{"Ill}}$  $\color{#b65fc8}{\textsf{break}}$   $\color{#8548b0}{\textsf{your}}$  $\color{#573299}{\textsf{bones}}$  $\color{#2c2181}{\textsf{with}}$ $\color{#131c69}{\textsf{all}}$ $\color{#e07bd9}{\textsf{the}}$ $\color{#b65fc8}{\textsf{love i }}$ $\color{#8548b0}{\textsf{carry."}}$
 
@@ -43,4 +44,4 @@ $\color{#e07bd9}{\textsf{"Clueless , Mike , Kisu , Ryu , Esli , Mero , Sam , Sol
 
 </div>
 
-$\color{#8A2BE2}{\textsf{Blue Violet}}$
+$\color{#8A2BE2}{\textsf{｡ ˚ ︶︶ꔫ︶︶‌ ₊ ˚ ︶︶ꔫ︶︶‌ ｡˚}}$
