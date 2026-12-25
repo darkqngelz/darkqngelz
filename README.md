@@ -24,7 +24,7 @@ masc terms
 
 <br>
 
-asian &nbsp; , &nbsp;  
+americ &nbsp; , &nbsp;  low energy
 
 </td>
 </tr>
