@@ -8,7 +8,7 @@
 <p align="left">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; I'll compliment <font color="#8b949e">you</font> frequently. . . ♡</p>
 
 <!-- MAIN CENTER ILLUSTRATION -->
-<img src="YOUR_MAIN_ILLUSTRATION_URL" width="380">
+<img src="boothill red.png" width="380">
 
 <!-- SECOND QUOTE -->
 <p align="right">I wanna treat <font color="#8b949e">you</font> decently ! &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
