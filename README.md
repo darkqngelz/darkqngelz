@@ -1,7 +1,7 @@
 
 
 <!-- TOP LEFT: LARGE CHARACTER ART -->
-<img src="YOUR_TOP_LEFT_CHARACTER_URL" width="195">
+<img src="ok,,.png" width="195">
 
 </td>
 <td width="210" align="center" valign="middle">
@@ -20,5 +20,5 @@
 <td width="210" align="center" valign="middle">
 
 <!-- BOTTOM LEFT: NAME, AGE & ORIENTATION -->
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <font size="5"><i>Malmo</i></font>  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <font size="5"><i>Angel</i></font>  
 <
