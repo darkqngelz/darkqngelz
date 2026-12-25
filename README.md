@@ -18,7 +18,7 @@
 <br>
 &nbsp; int &nbsp; ∮ &nbsp; semi afk<br>
 &nbsp; filo &nbsp;&nbsp; ══ &nbsp;&nbsp; ( *afk )<br>
-&nbsp; Ꮘ &nbsp; **byi & dni** ۫ below (wip)
+&nbsp; Ꮘ &nbsp; byi & dni ۫ below (wip)
 </font>
 
 </td>
