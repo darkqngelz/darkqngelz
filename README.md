@@ -20,7 +20,7 @@ masc terms
 
 <br>
 
-**aroace** &nbsp; & &nbsp; **male**  
+**bisexual** &nbsp; & &nbsp; **male**  
 
 <br>
 
@@ -43,7 +43,7 @@ asian &nbsp; , &nbsp; 12/24/26
 
 <br>
 
-**gay** &nbsp; . &nbsp; low energy
+**int freely** &nbsp; . &nbsp; low energy
 
 </td>
 <td width="210" align="center" valign="middle">
