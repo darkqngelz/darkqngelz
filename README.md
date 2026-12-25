@@ -11,7 +11,7 @@
 <td width="210" align="center" valign="middle">
 
 <!-- TOP RIGHT: NAME, PRONOUNS & IDENTITY -->
-• &nbsp; **qngel** &nbsp; or &nbsp; <u>rangel</u>  
+• &nbsp; **qngel** &nbsp; or &nbsp; <u>angel</u>  
 
 <br>
 
