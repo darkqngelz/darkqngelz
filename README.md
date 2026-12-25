@@ -9,7 +9,7 @@
 $\color{#e07bd9}{\textsf{"Ill}}$  $\color{#b65fc8}{\textsf{break}}$   $\color{#8548b0}{\textsf{your}}$  $\color{#573299}{\textsf{bones}}$  $\color{#2c2181}{\textsf{with}}$ $\color{#131c69}{\textsf{all}}$ $\color{#e07bd9}{\textsf{the}}$ $\color{#b65fc8}{\textsf{love i }}$ $\color{#8548b0}{\textsf{carry."}}$
 
 <!-- MAIN CENTER ILLUSTRATION -->
-<img src="neonn.png" width="600">
+<img src="so neonn.png" width="600">
 
 <!-- SECOND QUOTE -->
 $\color{#e07bd9}{\textsf{"Holding}}$  $\color{#b65fc8}{\textsf{His}}$   $\color{#8548b0}{\textsf{cold}}$  $\color{#573299}{\textsf{hands}}$  $\color{#2c2181}{\textsf{with}}$ $\color{#131c69}{\textsf{mine~"}}$ 
@@ -31,7 +31,7 @@ $\color{#8A2BE2}{\textsf{｡ ˚ ︶︶ꔫ︶︶‌ ₊ ˚ ︶︶ꔫ︶︶‌ ｡
 <td width="700" align="center" valign="middle">
 
 <!-- BOTTOM RIGHT: MINI CHARACTERS & CLICKABLE LINKS -->
-<img src="so neonn.png" width="500">
+<img src="neonn.png" width="500">
 
 <u>[MERRY](YOUR_URL_1)</u> &nbsp; <font color="#8b949e">[STRAWPAGE](https://zanys-info.straw.page/)</font> &nbsp; <u>[CHRISTMAS](YOUR_URL_3)</u>
                                                                              . 
