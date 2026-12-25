@@ -2,13 +2,13 @@
 
 <table>
 <tr>
-<td width="210" align="center" valign="middle">
+<td width="700" align="center" valign="middle">
 
 <!-- TOP LEFT: CHIBI CHARACTER -->
-<img src="boothill red.png" width="180">
+<img src="boothill red.png" width="700">
 
 </td>
-<td width="210" align="center" valign="middle">
+<td width="700" align="center" valign="middle">
 
 <!-- TOP RIGHT: NAME, PRONOUNS & IDENTITY -->
 • &nbsp; **angel** &nbsp; or &nbsp; <u>zan</u>  
