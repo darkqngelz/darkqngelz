@@ -16,7 +16,7 @@ $\color{#e07bd9}{\textsf{"Holding}}$  $\color{#b65fc8}{\textsf{His}}$   $\color{
 <!-- MIDDLE BIO & TAGS -->
 $\color{#b65fc8}{\textsf{𝒜𝓃}}$ $\color{#8548b0}{\textsf{𝑔𝑒𝓁}}$ &nbsp;&nbsp; ┼─ &nbsp;&nbsp; <font color="#8A2BE2">Semi</font> &nbsp; . &nbsp; A<font color="#8A2BE2">fk</font>  
 ♡ . &nbsp; . &nbsp; $\color{#573299}{\textsf{He}}$ $\color{#2c2181}{\textsf{Him}}$ &nbsp; <font color="#8b949e"><u>Int freely </u></font>  
-Friendly &nbsp; ✕ &nbsp; <font color="#8b949e">𝓜</font> &nbsp; <3  
+Friendly &nbsp; ✕ &nbsp; <font color="#8b949e">𝓜!!</font> &nbsp;   
 
 </td>
 </tr>
