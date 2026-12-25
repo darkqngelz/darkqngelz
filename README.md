@@ -15,8 +15,8 @@
 
 <!-- MIDDLE BIO & TAGS -->
 $\color{#b65fc8}{\textsf{𝒜𝓃}}$ $\color{#8548b0}{\textsf{𝑔𝑒𝓁}}$ &nbsp;&nbsp; ┼─ &nbsp;&nbsp; <font color="#8A2BE2">Semi</font> &nbsp; . &nbsp; A<font color="#8A2BE2">fk</font>  
-♡ . &nbsp; . &nbsp; $\color{#573299}{\textsf{He}}$ $\color{#2c2181}{\textsf{Him}}$ &nbsp; <font color="#8b949e"><u>text text</u></font>  
-text text &nbsp; ✕ &nbsp; <font color="#8b949e">text</font> &nbsp; 🕶️  
+♡ . &nbsp; . &nbsp; $\color{#573299}{\textsf{He}}$ $\color{#2c2181}{\textsf{Him}}$ &nbsp; <font color="#8b949e"><u>Wip Wip </u></font>  
+Wip Wip &nbsp; ✕ &nbsp; <font color="#8b949e">text</font> &nbsp; 🕶️  
 
 </td>
 </tr>
@@ -24,7 +24,7 @@ text text &nbsp; ✕ &nbsp; <font color="#8b949e">text</font> &nbsp; 🕶️
 <td width="700" align="center" valign="middle">
 
 <!-- BOTTOM LEFT: CO RENTRY TEXT -->
-<font color="#8b949e">CO</font> &nbsp; ╰╮ &nbsp; RENTRY
+<font color="#8b949e">CO</font> &nbsp; ╰╮ &nbsp; QNGEL
 
 </td>
 <td width="700" align="center" valign="middle">
