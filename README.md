@@ -2,72 +2,54 @@
 
 <table>
 <tr>
-<td colspan="2" align="center">
+<td width="210" align="center" valign="middle">
 
-<!-- TOP SWIRLY LINE DIVIDER (Use an image, or keep the simple text wave below) -->
-<img src="divid (2).png" width="600">
-
-</td>
-</tr>
-<tr>
-<td width="600" align="center" valign="middle">
-
-<!-- TOP LEFT SKETCH IMAGE -->
-<img src="zhongli 2.png" width="600">
+<!-- TOP LEFT: CHIBI CHARACTER -->
+<img src="YOUR_TOP_LEFT_CHIBI_URL" width="180">
 
 </td>
-<td width="600" align="center" valign="middle">
+<td width="210" align="center" valign="middle">
 
-<!-- TOP RIGHT BIO TEXT -->
-*Summer*  
-● . . . *july 16*  
-*male* ✩ *s-afk.*  
+<!-- TOP RIGHT: NAME, PRONOUNS & IDENTITY -->
+• &nbsp; **qngel** &nbsp; or &nbsp; <u>rangel</u>  
 
 <br>
 
-*( matching w ) M!*  
-#01 *alnst fan* !  
-✞
-𝓝ot really talkative at first.
-</td>
-</tr>
-<tr>
-<td colspan="2" align="center">
+ε &nbsp; **he** &nbsp;&nbsp; him &nbsp; 3  
+masc terms  
 
 <br>
 
-<!-- MIDDLE LYRIC QUOTE -->
-  
-. *This goodbye , Is no.. surprise.*  
-**彼の冷たい手** *glimmering moonlight*
+**aroace** &nbsp; & &nbsp; **male**  
 
 <br>
 
+asian &nbsp; , &nbsp; 12/24/26
 </td>
 </tr>
 <tr>
-<td width="220" align="center" valign="middle">
+<td width="210" align="center" valign="middle">
 
-<!-- BOTTOM LEFT ABOUT PARAGRAPH -->
-. . . ˙✩.・ . . .
+<!-- BOTTOM LEFT: SYMBOLS & TRAITS -->
+ᵛ &nbsp; ε𐙚 . &nbsp; ˚ &nbsp; ʚ♡ɞ  
 
-*very silly and friendly! w2i slow response offtab , usually*  
-*rlly tired. and most drained , but*  
-*im good. int freely , hobbies r*  
-*drawing, gaming and violin. / *  
-*basketball / volleyball / soccer / gymnastics and etc. !! >.<*
-                          .
-                          
-                        
-                          ♡
- ᴄʟᴏᴡɴᴇʀʏ , ᴋɪsᴜ , ᴍɪᴋᴇ , ᴇsʟɪ , ʀʏᴜ , ʀᴜʙʏ , ᴇʟɪᴀs , ᴋᴇɴᴊɪ , ᴄᴀʀsᴏɴ , sᴀᴍ , ᴅᴀɴɪᴀ , ғᴇʟɪx , ʟᴀɪᴋᴀ , ᴊɪᴀ , sᴏʟᴀ , ᴋᴇɪ , ᴡᴀʏɴᴇ , ᴡᴜᴍʙʟᴇ , sʜɪɢ , ᴍᴇʀᴏ. ;
-known as Zan
+<br>
+
+<u>istj</u> &nbsp; ♡ &nbsp; s-afk
+
+<br>
+
+**heavy** &nbsp; introvert
+
+<br>
+
+**gay** &nbsp; . &nbsp; low energy
 
 </td>
-<td width="200" align="center" valign="middle">
+<td width="210" align="center" valign="middle">
 
-<!-- BOTTOM RIGHT CHARACTER IMAGE -->
-<img src="zhongli.png" width="600">
+<!-- BOTTOM RIGHT: KEYCHAIN / CHARM GRAPHIC -->
+<img src="YOUR_BOTTOM_RIGHT_CHARM_URL" width="180">
 
 </td>
 </tr>
