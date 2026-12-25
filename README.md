@@ -15,7 +15,7 @@
 
 <!-- MIDDLE BIO & TAGS -->
 $\color{#b65fc8}{\textsf{𝒜𝓃}}$ $\color{#8548b0}{\textsf{𝑔𝑒𝓁}}$ &nbsp;&nbsp; ┼─ &nbsp;&nbsp; <font color="#8b949e">prn</font> &nbsp; . &nbsp; p<font color="#8b949e">rn</font>  
-♡ . &nbsp; . &nbsp; text text &nbsp; <font color="#8b949e"><u>text text</u></font>  
+♡ . &nbsp; . &nbsp; $\color{#573299}{\textsf{He}}$ $\color{#2c2181}{\textsf{Him}}$ &nbsp; <font color="#8b949e"><u>text text</u></font>  
 text text &nbsp; ✕ &nbsp; <font color="#8b949e">text</font> &nbsp; 🕶️  
 
 </td>
@@ -39,3 +39,5 @@ text text &nbsp; ✕ &nbsp; <font color="#8b949e">text</font> &nbsp; 🕶️
 </table>
 
 </div>
+
+$\color{#8A2BE2}{\textsf{Blue Violet}}$
