@@ -1,7 +1,7 @@
 
 
 <!-- TOP RIGHT CHIBI ART -->
-<img src="red divider f.png" width="170">
+<img src="red divider f.png" width="600">
 
 </td>
 </tr>
@@ -12,7 +12,7 @@
 text  
 
 <!-- MIDDLE WIDE BANNER -->
-<img src="boothill red.png" width="420">
+<img src="boothill red.png" width="600">
 
 <!-- LOWER BIO TEXT BLOCK & CLICKABLE PLAYLIST -->
 text &nbsp;&nbsp; **text**  
@@ -32,7 +32,7 @@ text &nbsp;&nbsp; **text**
 <td width="190" align="center" valign="middle">
 
 <!-- BOTTOM RIGHT CHIBI DUO ART -->
-<img src="red divider f.png" width="175">
+<img src="red divider f.png" width="600">
 
 </td>
 </tr>
