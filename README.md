@@ -14,7 +14,7 @@
 <p align="right">I wanna treat <font color="#8b949e">you</font> decently ! &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
 
 <!-- MIDDLE BIO & TAGS -->
-$\color{#b65fc8}{\textsf{𝒜𝓃}}$ $\color{#8548b0}{\textsf{𝑔𝑒𝓁}}$ &nbsp;&nbsp; ┼─ &nbsp;&nbsp; <font color="#8b949e">prn</font> &nbsp; . &nbsp; p<font color="#8b949e">rn</font>  
+$\color{#b65fc8}{\textsf{𝒜𝓃}}$ $\color{#8548b0}{\textsf{𝑔𝑒𝓁}}$ &nbsp;&nbsp; ┼─ &nbsp;&nbsp; <font color="#8b949e">Semi</font> &nbsp; . &nbsp; p<font color="#8b949e">rn</font>  
 ♡ . &nbsp; . &nbsp; $\color{#573299}{\textsf{He}}$ $\color{#2c2181}{\textsf{Him}}$ &nbsp; <font color="#8b949e"><u>text text</u></font>  
 text text &nbsp; ✕ &nbsp; <font color="#8b949e">text</font> &nbsp; 🕶️  
 
