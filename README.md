@@ -8,7 +8,7 @@
 <p align="left">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; I'll compliment <font color="#8b949e">you</font> frequently. . . ♡</p>
 
 <!-- MAIN CENTER ILLUSTRATION -->
-<img src="ruii.png" width="380">
+<img src="ruii.png" width="500">
 
 <!-- SECOND QUOTE -->
 <p align="right">I wanna treat <font color="#8b949e">you</font> decently ! &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
@@ -27,10 +27,10 @@ text text &nbsp; ✕ &nbsp; <font color="#8b949e">text</font> &nbsp; 🕶️
 <font color="#8b949e">CO</font> &nbsp; ╰╮ &nbsp; RENTRY
 
 </td>
-<td width="200" align="center" valign="middle">
+<td width="500" align="center" valign="middle">
 
 <!-- BOTTOM RIGHT: MINI CHARACTERS & CLICKABLE LINKS -->
-<img src="chibi rui.png" width="140">
+<img src="chibi rui.png" width="400">
 
 <u>[LINK](YOUR_URL_1)</u> &nbsp; <font color="#8b949e">[LINK](YOUR_URL_2)</font> &nbsp; <u>[LINK](YOUR_URL_3)</u>
 
