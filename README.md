@@ -35,7 +35,7 @@ Friendly &nbsp; ✕ &nbsp; <font color="#8b949e">𝓜!!</font> &nbsp;
 
 <u>[MERRY](YOUR_URL_1)</u> &nbsp; <font color="#8b949e">[STRAWPAGE](https://zanys-info.straw.page/)</font> &nbsp; <u>[CHRISTMAS](YOUR_URL_3)</u>
  <details>
-<summary> 𝓑𝓨𝓘  ꨄ︎  𝓛𝓘𝓚𝓔𝓢 / 𝓓𝓝𝓘ㅤꨄ︎ 𝓓𝓘𝓢𝓛𝓘𝓚𝓔𝓢  </summary>
+<summary> byi ♥ likes ; dni ♥ dislikes  </summary>
   ♡
 
   
@@ -54,7 +54,7 @@ Friendly &nbsp; ✕ &nbsp; <font color="#8b949e">𝓜!!</font> &nbsp;
 
                                                                             
   <details>
-<summary> 𝓑𝓨𝓘  ꨄ︎  𝓛𝓘𝓚𝓔𝓢 / 𝓓𝓝𝓘ㅤꨄ︎ 𝓓𝓘𝓢𝓛𝓘𝓚𝓔𝓢  </summary>                                                                      ♡
+<summary> ♥ Friendsies / Family  </summary>                                                                      ♡
 $\color{#ffffff}{\textsf{"Clueless , Mike , Kisu , Ryu , Esli , Mero , Sam , Sola , Laika ,  , }}$  $\color{#bfbfbf}{\textsf{Carson , Kenji , Elias , Wayne , Kei , }}$   $\color{#7f7f7f}{\textsf{Dania , Felix ,  Des , Dot , Xavian , Judy , Mya , }}$  $\color{#404040}{\textsf{Devyn , Manon , Aden , Emily , Abel , August , Angel ,  Julian , Carman , Runt , Yuki , Melody , }}$  $\color{#000000}{\textsf{Lina , Zachary , Adam , Zoey , Wumble!! , Shig!! , }}$ $\color{#ffffff}{\textsf{Zian , }}$ $\color{##bfbfbf}{\textsf{Peyton , Patricia , Maxi , Alexandra , Hailey , Chalil , Loveli , ANTIHER0 }}$ $\color{#7f7f7f}{\textsf{Arzana , Another Angel , Zoey. }}$ $\color{#404040}{\textsf{. hihi + etc "}}$
 </details>
 </td>
