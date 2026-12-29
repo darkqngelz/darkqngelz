@@ -34,10 +34,29 @@ Friendly &nbsp; ✕ &nbsp; <font color="#8b949e">𝓜!!</font> &nbsp;
 <img src="giggl.png" width="500">
 
 <u>[MERRY](YOUR_URL_1)</u> &nbsp; <font color="#8b949e">[STRAWPAGE](https://zanys-info.straw.page/)</font> &nbsp; <u>[CHRISTMAS](YOUR_URL_3)</u>
-                                                                             . 
-                                                                             ♡
-$\color{#ffffff}{\textsf{"Clueless , Mike , Kisu , Ryu , Esli , Mero , Sam , Sola , Laika ,  , }}$  $\color{#bfbfbf}{\textsf{Carson , Kenji , Elias , Wayne , Kei , }}$   $\color{#7f7f7f}{\textsf{Dania , Felix ,  Des , Dot , Xavian , Judy , Mya , }}$  $\color{#404040}{\textsf{Devyn , Manon , Aden , Emily , Abel , August , Angel ,  Julian , Carman , Runt , Yuki , Melody , }}$  $\color{#000000}{\textsf{Lina , Zachary , Adam , Zoey , Wumble!! , Shig!! , }}$ $\color{#ffffff}{\textsf{Zian , }}$ $\color{##bfbfbf}{\textsf{Peyton , Patricia , Maxi , Alexandra , Hailey , Chalil , Loveli , ANTIHER0 }}$ $\color{#7f7f7f}{\textsf{Arzana , Another Angel , Zoey. }}$ $\color{#404040}{\textsf{. hihi + etc "}}$
+ <details>
+<summary> 𝓑𝓨𝓘  ꨄ︎  𝓛𝓘𝓚𝓔𝓢 / 𝓓𝓝𝓘ㅤꨄ︎ 𝓓𝓘𝓢𝓛𝓘𝓚𝓔𝓢  </summary>
+  ♡
 
+  
+(˶ᵔ ᵕ ᵔ˶) BYI: I don't mind if you hug. Just know I am a sensitive person. I can be really nice and energetic and can sometimes take jokes if they're not seriously. I enjoy being with close friends/friends and people I get along with. I dont share personal information way too fast so please don't try to force me to.
+
+♡
+
+(˶ᵔ ᵕ ᵔ˶) LIKES: I *like* people I can trust, gaming , sleeping , writing , drawing , listening to music , having motivation sometimes , watching fav animes/youtubers with close ppl, making funny jokes and stuff. enjoying favorite games with close friends. feeling happy for a long time. being organized, being kind if deserved.
+                                                                ♡
+
+💢 DNI: Do not interact if you are a homophobic , transphobic , rude/weird for no reason at all , fat shamer, or an **OP or person I DO NOT like OR my friends DO NOT LIKE.**
+
+ ♡
+💢 DISLIKES:  I **dont** like feeling left out, feeling like my energy is being wasted, feeling like I did something wrong or being overwhelmed / feeling helpless when I can't comfort somebody or feeling like I'm not with a person enough . being insecure of my skins sadly , or other stuff.
+</details>                                                                            . 
+
+                                                                            
+  <details>
+<summary> 𝓑𝓨𝓘  ꨄ︎  𝓛𝓘𝓚𝓔𝓢 / 𝓓𝓝𝓘ㅤꨄ︎ 𝓓𝓘𝓢𝓛𝓘𝓚𝓔𝓢  </summary>                                                                      ♡
+$\color{#ffffff}{\textsf{"Clueless , Mike , Kisu , Ryu , Esli , Mero , Sam , Sola , Laika ,  , }}$  $\color{#bfbfbf}{\textsf{Carson , Kenji , Elias , Wayne , Kei , }}$   $\color{#7f7f7f}{\textsf{Dania , Felix ,  Des , Dot , Xavian , Judy , Mya , }}$  $\color{#404040}{\textsf{Devyn , Manon , Aden , Emily , Abel , August , Angel ,  Julian , Carman , Runt , Yuki , Melody , }}$  $\color{#000000}{\textsf{Lina , Zachary , Adam , Zoey , Wumble!! , Shig!! , }}$ $\color{#ffffff}{\textsf{Zian , }}$ $\color{##bfbfbf}{\textsf{Peyton , Patricia , Maxi , Alexandra , Hailey , Chalil , Loveli , ANTIHER0 }}$ $\color{#7f7f7f}{\textsf{Arzana , Another Angel , Zoey. }}$ $\color{#404040}{\textsf{. hihi + etc "}}$
+</details>
 </td>
 </tr>
 </table>
