@@ -39,17 +39,17 @@ Friendly &nbsp; ✕ &nbsp; <font color="#8b949e">𝓜!!</font> &nbsp;
   ♡
 
   
-(˶ᵔ ᵕ ᵔ˶) BYI: I don't mind if you hug. Just know I am a sensitive person. I can be really nice and energetic and can sometimes take jokes if they're not seriously. I enjoy being with close friends/friends and people I get along with. I dont share personal information way too fast so please don't try to force me to.
+<3 BYI: I don't mind if you hug. Just know I am a sensitive person. I can be really nice and energetic and can sometimes take jokes if they're not seriously. I enjoy being with close friends/friends and people I get along with. I dont share personal information way too fast so please don't try to force me to.
 
 ♡
 
-(˶ᵔ ᵕ ᵔ˶) LIKES: I *like* people I can trust, gaming , sleeping , writing , drawing , listening to music , having motivation sometimes , watching fav animes/youtubers with close ppl, making funny jokes and stuff. enjoying favorite games with close friends. feeling happy for a long time. being organized, being kind if deserved.
+<3 LIKES: I *like* people I can trust, gaming , sleeping , writing , drawing , listening to music , having motivation sometimes , watching fav animes/youtubers with close ppl, making funny jokes and stuff. enjoying favorite games with close friends. feeling happy for a long time. being organized, being kind if deserved.
                                                                 ♡
 
-💢 DNI: Do not interact if you are a homophobic , transphobic , rude/weird for no reason at all , fat shamer, or an **OP or person I DO NOT like OR my friends DO NOT LIKE.**
+>:( DNI: Do not interact if you are a homophobic , transphobic , rude/weird for no reason at all , fat shamer, or an **OP or person I DO NOT like OR my friends DO NOT LIKE.**
 
  ♡
-💢 DISLIKES:  I **dont** like feeling left out, feeling like my energy is being wasted, feeling like I did something wrong or being overwhelmed / feeling helpless when I can't comfort somebody or feeling like I'm not with a person enough . being insecure of my skins sadly , or other stuff.
+>:( DISLIKES:  I **dont** like feeling left out, feeling like my energy is being wasted, feeling like I did something wrong or being overwhelmed / feeling helpless when I can't comfort somebody or feeling like I'm not with a person enough . being insecure of my skins sadly , or other stuff.
 </details>                                                                            . 
 
                                                                             
