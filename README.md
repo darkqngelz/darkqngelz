@@ -54,7 +54,7 @@ Friendly &nbsp; ✕ &nbsp; <font color="#8b949e">𝓜!!</font> &nbsp;
 
                                                                             
   <details>
-<summary> ♥ Friendsies / Family  </summary>                                                                      ♡
+<summary> ♥ Friendsies / Family / oomfs  </summary>                                                                      ♡
 $\color{#ffffff}{\textsf{"Clueless , Mike , Kisu , Ryu , Esli , Mero , Sam , Sola , Laika ,  , }}$  $\color{#bfbfbf}{\textsf{Carson , Kenji , Elias , Wayne , Kei , }}$   $\color{#7f7f7f}{\textsf{Dania , Felix ,  Des , Dot , Xavian , Judy , Mya , }}$  $\color{#404040}{\textsf{Devyn , Manon , Aden , Emily , Abel , August , Angel ,  Julian , Carman , Runt , Yuki , Melody , }}$  $\color{#000000}{\textsf{Lina , Zachary , Adam , Zoey , Wumble!! , Shig!! , }}$ $\color{#ffffff}{\textsf{Zian , }}$ $\color{##bfbfbf}{\textsf{Peyton , Patricia , Maxi , Alexandra , Hailey , Chalil , Loveli , ANTIHER0 }}$ $\color{#7f7f7f}{\textsf{Arzana , Another Angel , Zoey. }}$ $\color{#404040}{\textsf{. hihi + etc "}}$
 </details>
 </td>
