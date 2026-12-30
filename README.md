@@ -33,7 +33,7 @@ Friendly &nbsp; ✕ &nbsp; <font color="#8b949e">𝓜!!</font> &nbsp;
 <!-- BOTTOM RIGHT: MINI CHARACTERS & CLICKABLE LINKS -->
 <img src="giggl.png" width="500">
 
-<u>[MERRY](YOUR_URL_1)</u> &nbsp; <font color="#8b949e">[STRAWPAGE](https://zanys-info.straw.page/)</font> &nbsp; <u>[CHRISTMAS](YOUR_URL_3)</u>
+<u>[WIP](YOUR_URL_1)</u> &nbsp; <font color="#8b949e">[STRAWPAGE](https://zanys-info.straw.page/)</font> &nbsp; <u>[WIP](YOUR_URL_3)</u>
  <details>
 <summary> byi ♥ likes ; dni ♥ dislikes  </summary>
   ♡
