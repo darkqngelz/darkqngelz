@@ -54,8 +54,8 @@ Friendly &nbsp; ✕ &nbsp; <font color="#8b949e">𝓜!!</font> &nbsp;
 
 
 <details>
-<summary> Gimmick responses  </summary>                                                                      ♡
-Whoever told me I was following a p_do defender thank you I unfollowed em-
+<summary> Responding to Gimmics  </summary>                                                                      ♡
+Whoever told me I was following a p_do defender thank you I unfollowed em- I rarely chec my strawpage so much so im so sorry-
 </details>
                                                                             
   <details>
