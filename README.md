@@ -52,6 +52,11 @@ Friendly &nbsp; ✕ &nbsp; <font color="#8b949e">𝓜!!</font> &nbsp;
 >:( DISLIKES:  I **dont** like feeling left out, feeling like my energy is being wasted, feeling like I did something wrong or being overwhelmed / feeling helpless when I can't comfort somebody or feeling like I'm not with a person enough . being insecure of my skins sadly , or other stuff.
 </details>                                                                            . 
 
+
+<details>
+<summary> Gimmick responses  </summary>                                                                      ♡
+Whoever told me I was following a p_do defender thank you I unfollowed em-
+</details>
                                                                             
   <details>
 <summary> ♥ Friendsies / Family / oomfs  </summary>                                                                      ♡
